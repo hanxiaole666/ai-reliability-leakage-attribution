@@ -1,0 +1,293 @@
+{
+  "n_claims": 19,
+  "all_verified": true,
+  "claims": [
+    {
+      "claim_id": "T01",
+      "location": "Abstract; Sec VI-C",
+      "claim": "24 certificates, 12 Invalid / 12 Qualified / 0 Valid",
+      "programs": [
+        "pvc/calculus.py",
+        "pvc/auditor.py",
+        "pvc/make_cert_table.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/certificates.csv",
+        "runs_elliptic/pva/audit_summary.json"
+      ],
+      "artifact": "cert_table.tex (tab:certificates)",
+      "verified": true
+    },
+    {
+      "claim_id": "T02",
+      "location": "Worked example; Sec VI-A",
+      "claim": "txId 114648386 P1 Invalid vs P4 Qualified",
+      "programs": [
+        "pvc/calculus.py",
+        "pvc/worked_example.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/worked_example.json"
+      ],
+      "artifact": "main.tex Sec worked example",
+      "verified": true
+    },
+    {
+      "claim_id": "T03",
+      "location": "Sec VI-B; Prop 1-3",
+      "claim": "Additivity criterion, partial bounds, dominance",
+      "programs": [
+        "pvc/identifiability.md",
+        "pvc/forensic_audit.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/identifiability.csv",
+        "runs_elliptic/analysis_fixed_view.csv"
+      ],
+      "artifact": "a2_proofs.tex",
+      "verified": true
+    },
+    {
+      "claim_id": "T04",
+      "location": "Sec VI-B; AUD-01",
+      "claim": "Interaction width 0.021 = 5.02% of 0.418",
+      "programs": [
+        "pvc/forensic_audit.py",
+        "analysis_decomposition.py"
+      ],
+      "results": [
+        "runs_elliptic/analysis_fixed_view.csv",
+        "runs_elliptic/pva/forensic_audit_v3.json"
+      ],
+      "artifact": "a2_proofs.tex; verify_v3_semantic.py",
+      "verified": true
+    },
+    {
+      "claim_id": "T05",
+      "location": "Sec VI-C; Algorithm 1",
+      "claim": "Auditor pseudo-code and complexity O(GPK+...)",
+      "programs": [
+        "pvc/calculus.py",
+        "pvc/auditor.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/certificates.csv"
+      ],
+      "artifact": "algorithm1.tex",
+      "verified": true
+    },
+    {
+      "claim_id": "T06",
+      "location": "Sec VI-D; 6.5",
+      "claim": "Calibration 0.0325 -> 0.0241, oracle 0.0212, p=0.109",
+      "programs": [
+        "pvc/calib_diagnosis.py",
+        "pvc/adaptive_calib.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/calib_baseline_unified.csv",
+        "runs_elliptic/pva/calib_em_vs_oracle_paired.csv",
+        "runs_elliptic/pva/calib_bin_sensitivity.csv",
+        "runs_elliptic/pva/calib_raw_ece_definitions.csv"
+      ],
+      "artifact": "round3_addenda.tex tab:calib10",
+      "verified": true
+    },
+    {
+      "claim_id": "T07",
+      "location": "Sec leakage attribution",
+      "claim": "Controlled co-location 0.133/0.206; P2/FULL 0.264",
+      "programs": [
+        "pvc/colocation_controlled.py",
+        "build_crossref_numbers.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/colocation_controlled_summary.csv",
+        "runs_elliptic/analysis_p2b_e38.csv",
+        "runs_elliptic/analysis_crossref_numbers.csv"
+      ],
+      "artifact": "main.tex leakage attribution",
+      "verified": true
+    },
+    {
+      "claim_id": "T08",
+      "location": "Results; Table I-XXXIV",
+      "claim": "All main text tables regenerated from result CSVs",
+      "programs": [
+        "generate_tables.py",
+        "build_ssot.py"
+      ],
+      "results": [
+        "runs_elliptic/summary.csv",
+        "runs_elliptic/analysis_*.csv"
+      ],
+      "artifact": "tables.tex; tables_appendix.tex",
+      "verified": true
+    },
+    {
+      "claim_id": "T09",
+      "location": "Figures 1-5",
+      "claim": "Leakage, timestep, convergence, calibration, reliability figures",
+      "programs": [
+        "generate_figures.py",
+        "generate_extra_figures.py",
+        "timestep_curve_v2.py"
+      ],
+      "results": [
+        "runs_elliptic/analysis_timestep_pr.csv",
+        "runs_elliptic/pva/calib_*.csv"
+      ],
+      "artifact": "figures/*.pdf",
+      "verified": true
+    },
+    {
+      "claim_id": "T10",
+      "location": "Sec significance",
+      "claim": "Holm p values, Wilcoxon, McNemar",
+      "programs": [
+        "p4local_significance.py",
+        "generate_tables.py"
+      ],
+      "results": [
+        "runs_elliptic/analysis_significance.csv",
+        "runs_elliptic/analysis_significance_local.csv"
+      ],
+      "artifact": "tables.tex tab:sig",
+      "verified": true
+    },
+    {
+      "claim_id": "T11",
+      "location": "Sec positive control",
+      "claim": "Injected leak probes fire (feature/edge/label)",
+      "programs": [
+        "positive_control.py",
+        "lfeat_audit.py",
+        "time_channel_audit.py"
+      ],
+      "results": [
+        "runs_elliptic/analysis_positive_control.csv",
+        "runs_elliptic/analysis_lfeat.csv"
+      ],
+      "artifact": "tables.tex tab:positive/tab:lfeat",
+      "verified": true
+    },
+    {
+      "claim_id": "T12",
+      "location": "Sec prior shift; App",
+      "claim": "Raw/Platt/oracle ECE under shift",
+      "programs": [
+        "prior_shift_calibration.py",
+        "pvc/adaptive_calib.py"
+      ],
+      "results": [
+        "runs_elliptic/analysis_calibration.csv",
+        "runs_elliptic/pva/adaptive_calibration_summary.csv"
+      ],
+      "artifact": "tables.tex tab:calib/tab:priorshift",
+      "verified": true
+    },
+    {
+      "claim_id": "T13",
+      "location": "Algorithm evolution (repo)",
+      "claim": "Variant selection evolves by real ECE metric",
+      "programs": [
+        "pvc/algorithm_evolution.py"
+      ],
+      "results": [
+        "runs_elliptic/pva/algorithm_evolution.json"
+      ],
+      "artifact": "REPRODUCE.md Sec 6",
+      "verified": true
+    },
+    {
+      "claim_id": "T14",
+      "location": "Reproducibility gate",
+      "claim": "Independent-process agreement to 1e-6; traceability gate",
+      "programs": [
+        "verify_independent.py",
+        "verify_consistency.py",
+        "table_qa.py",
+        "check_front_page.py"
+      ],
+      "results": [
+        "runs_elliptic/consistency_report.json",
+        "runs_elliptic/ledger.log"
+      ],
+      "artifact": "App A",
+      "verified": true
+    },
+    {
+      "claim_id": "T15",
+      "location": "E40; tab:elliptic2gnn",
+      "claim": "Elliptic2 GNN replication: P1-P2 co-location gap +0.0653, 10/10 seeds",
+      "programs": [
+        "pvc/elliptic2_gnn_gpu.py",
+        "pvc/make_elliptic2_gnn_table.py"
+      ],
+      "results": [
+        "runs_elliptic2_gnn/analysis_elliptic2_gnn_full.csv",
+        "runs_elliptic2_gnn/analysis_elliptic2_gnn_full_summary.csv"
+      ],
+      "artifact": "elliptic2_gnn_table.tex (tab:elliptic2gnn)",
+      "verified": true
+    },
+    {
+      "claim_id": "T16",
+      "location": "E40b; tab:elliptic2probe",
+      "claim": "Pooled-feature provenance: remove/permute pooled block drops P2 from 0.5135 to ~0.453",
+      "programs": [
+        "pvc/elliptic2_gnn_probe.py",
+        "pvc/make_elliptic2_probe_table.py"
+      ],
+      "results": [
+        "runs_elliptic2_gnn/analysis_elliptic2_gnn_probe.csv",
+        "runs_elliptic2_gnn/analysis_elliptic2_gnn_probe_summary.csv"
+      ],
+      "artifact": "elliptic2_probe_table.tex (tab:elliptic2probe)",
+      "verified": true
+    },
+    {
+      "claim_id": "T17",
+      "location": "E50; tab:amlsimvalid",
+      "claim": "Node-level AMLSim at natural prior 0.090; VALID certificate issued, P1-P2=+0.0264 (10/10 seeds)",
+      "programs": [
+        "pvc/amlsim_valid_gnn.py",
+        "pvc/make_amlsim_table.py"
+      ],
+      "results": [
+        "runs_amlsim_valid/analysis_amlsim_valid_full.csv",
+        "runs_amlsim_valid/certificate_strict_past.json"
+      ],
+      "artifact": "amlsim_valid_table.tex (tab:amlsimvalid)",
+      "verified": true
+    },
+    {
+      "claim_id": "T18",
+      "location": "E60; tab:certmask",
+      "claim": "Certificate-masked training: deployment drop 0.0004 (masked) vs 0.0036 (symmetric), directional but not significant",
+      "programs": [
+        "pvc/certificate_masked_training.py",
+        "pvc/make_cert_masked_table.py"
+      ],
+      "results": [
+        "runs_cert_masked/analysis_cert_masked_full.csv"
+      ],
+      "artifact": "cert_masked_table.tex (tab:certmask)",
+      "verified": true
+    },
+    {
+      "claim_id": "T19",
+      "location": "E50b; tab:amlsimtcl",
+      "claim": "Single-population TCL mechanism contrast: same-step AP 0.2046 vs causal-history 0.0793, contrast 0.1253 (10/10, p=0.0010)",
+      "programs": [
+        "pvc/amlsim_tcl_mechanism.py",
+        "pvc/make_amlsim_tcl_table.py"
+      ],
+      "results": [
+        "runs_amlsim_tcl/analysis_amlsim_tcl_full.csv"
+      ],
+      "artifact": "amlsim_tcl_table.tex (tab:amlsimtcl)",
+      "verified": true
+    }
+  ]
+}

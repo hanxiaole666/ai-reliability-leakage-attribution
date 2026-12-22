@@ -1,0 +1,4 @@
+[2026-11-28T03:38:45] LAUNCH suite=E9 mode=elliptic seeds=[0] force=False
+[2026-11-28T03:38:45] DATA_RESOLVED=elliptic
+[2026-11-28T03:38:57] SUITE E9: 0 cells
+[2026-11-28T03:39:14] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv

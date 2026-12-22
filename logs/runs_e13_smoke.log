@@ -1,0 +1,4 @@
+[2026-11-28T01:29:46] LAUNCH suite=E13 mode=toy seeds=[0] force=False
+[2026-11-28T01:29:46] DATA_RESOLVED=elliptic
+[2026-11-28T01:29:57] SUITE E13: 4 cells
+[2026-11-28T01:29:57] START E13_LOCAL_temporalsage/seed_0 model=temporalsage view=LOCAL protocol=P4

@@ -1,0 +1,4 @@
+[2026-11-27T22:47:52] LAUNCH suite=full mode=elliptic seeds=[0, 1, 2, 3, 4] force=True
+[2026-11-27T22:47:52] DATA_RESOLVED=elliptic
+[2026-11-27T22:48:05] SUITE E1: 40 cells
+[2026-11-27T22:48:05] START E1_P1_sage/seed_0 model=sage view=FULL protocol=P1

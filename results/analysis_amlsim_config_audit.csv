@@ -1,0 +1,5 @@
+﻿model,run,nodes,test_prior,pr_auc
+GraphSAGE,erroneous 20K,20000,0.089,0.1
+GraphSAGE,corrected 5K,5000,0.359,0.5
+XGBoost,erroneous 20K,20000,0.089,0.124
+XGBoost,corrected 5K,5000,0.359,0.578

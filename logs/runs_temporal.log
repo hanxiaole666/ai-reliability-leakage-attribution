@@ -1,0 +1,15 @@
+[2026-11-28T01:35:21] LAUNCH suite=E13 mode=toy seeds=[0] force=False
+[2026-11-28T01:35:21] DATA_RESOLVED=toy
+[2026-11-28T01:35:21] SUITE E13: 4 cells
+[2026-11-28T01:35:21] START E13_LOCAL_temporalsage/seed_0 model=temporalsage view=LOCAL protocol=P4
+[2026-11-28T01:35:26] DONE  E13_LOCAL_temporalsage/seed_0 PR-AUC=0.7829 secs=3.4
+[2026-11-28T01:35:26] START E13_FULL_temporalsage/seed_0 model=temporalsage view=FULL protocol=P4
+[2026-11-28T01:35:28] DONE  E13_FULL_temporalsage/seed_0 PR-AUC=0.8037 secs=2.2
+[2026-11-28T01:35:28] START E13_static_LOCAL_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T01:35:29] DONE  E13_static_LOCAL_sage/seed_0 PR-AUC=0.7699 secs=0.4
+[2026-11-28T01:35:29] START E13_static_FULL_sage/seed_0 model=sage view=FULL protocol=P4
+[2026-11-28T01:35:29] DONE  E13_static_FULL_sage/seed_0 PR-AUC=0.7864 secs=0.4
+[2026-11-28T01:35:29] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_temporal\summary.csv
+[2026-11-28T01:35:29] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_temporal\analysis_feature_provenance.csv
+[2026-11-28T01:35:29] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_temporal\analysis_resources.csv
+[2026-11-28T01:35:29] FINISHED

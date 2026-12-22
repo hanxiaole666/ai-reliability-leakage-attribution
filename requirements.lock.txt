@@ -1,0 +1,17 @@
+# Verified on 2026-11-27 with C:/Users/apple/anaconda3/python.exe
+# Python 3.11.5 | torch 2.2.1 (CUDA 11.8) | RTX 2060 6GB
+python==3.11.5
+numpy==1.26.4
+pandas==2.0.3
+scipy==1.17.1
+scikit-learn==1.5.2
+torch==2.2.1
+torch_geometric==2.8.1
+xgboost==2.0.3
+lightgbm==4.3.0
+PyYAML==6.0.2
+pytest==7.4.0
+
+# Deliberately NOT required:
+#   pyg-lib / torch-sparse -- the pipeline uses a pure scipy CSR neighbour sampler
+#   kaggle                -- download_data.py uses the REST endpoint directly

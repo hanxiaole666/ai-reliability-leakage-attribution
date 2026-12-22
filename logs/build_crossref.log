@@ -1,0 +1,83 @@
+value                           source                                            definition
+0.044    analysis_positive_control.csv             clean 95th-percentile threshold magnitude
+0.055      analysis_feature_sanity.csv                    aggregate-block mutual information
+0.074             analysis_leakage.csv           P1 seed-3 GraphSAGE minus XGBoost magnitude
+0.085             analysis_racsage.csv           RAC-SAGE LOCAL bootstrap CI lower magnitude
+0.149             analysis_racsage.csv                     RAC-SAGE LOCAL bootstrap CI upper
+0.179                   summary.csv E3                    FULL-view GraphSAGE minus MLP gain
+0.221                   summary.csv E3                   LOCAL-view GraphSAGE minus MLP gain
+0.273          runs_amlsim/summary.csv                        AMLSim P2b-to-P4 GraphSAGE gap
+0.446          runs_amlsim/summary.csv                     AMLSim P1-to-P4 XGBoost inflation
+0.567                  summary.csv E26        published GCN P1-to-P4 full-to-local inflation
+0.552                  summary.csv E31 published GCN fixed-FULL-view split-channel inflation
+0.581                  summary.csv E24                           30-epoch P4-LOCAL GraphSAGE
+0.040                  summary.csv E24                   30-epoch P4-LOCAL GraphSAGE seed SD
+0.881                  summary.csv E24                                30-epoch P2b GraphSAGE
+0.602      analysis_counterfactual.csv                     inference-time edge-removal delta
+0.141           runs_amlsim/E27_P4_xgb                       AMLSim chronological test prior
+0.573  analysis_time_feature_check.csv                    max local-feature/time correlation
+0.382  analysis_time_feature_check.csv               time predictability from local features
+0.467          analysis_fixed_view.csv                Elliptic GraphSAGE relative split lift
+0.525          analysis_fixed_view.csv                  AMLSim GraphSAGE relative split lift
+0.255          analysis_fixed_view.csv                  Elliptic XGBoost relative split lift
+0.194          analysis_fixed_view.csv                    AMLSim XGBoost relative split lift
+0.206          analysis_fixed_view.csv                 Elliptic2 XGBoost relative split lift
+0.453          analysis_fixed_view.csv          Elliptic GraphSAGE relative co-location lift
+0.454          analysis_fixed_view.csv            AMLSim GraphSAGE relative co-location lift
+0.252          analysis_fixed_view.csv            Elliptic XGBoost relative co-location lift
+0.146          analysis_fixed_view.csv              AMLSim XGBoost relative co-location lift
+0.189          analysis_fixed_view.csv           Elliptic2 XGBoost relative co-location lift
+0.384          analysis_fixed_view.csv                 Elliptic GraphSAGE split-channel lift
+0.226          analysis_fixed_view.csv                   Elliptic XGBoost split-channel lift
+0.045          analysis_fixed_view.csv                     AMLSim XGBoost split-channel lift
+0.099          analysis_fixed_view.csv                  Elliptic2 XGBoost split-channel lift
+0.363          analysis_fixed_view.csv    Elliptic GraphSAGE lift-based co-location contrast
+0.223          analysis_fixed_view.csv      Elliptic XGBoost lift-based co-location contrast
+0.064          analysis_fixed_view.csv      AMLSim GraphSAGE lift-based co-location contrast
+0.032          analysis_fixed_view.csv        AMLSim XGBoost lift-based co-location contrast
+0.011 analysis_amlsim_config_audit.csv                       erroneous AMLSim GraphSAGE lift
+0.035 analysis_amlsim_config_audit.csv                         erroneous AMLSim XGBoost lift
+0.765             analysis_p2b_e38.csv                 fixed-window GraphSAGE P2b_e38 PR-AUC
+0.931             analysis_p2b_e38.csv                   fixed-window XGBoost P2b_e38 PR-AUC
+0.264             analysis_p2b_e38.csv           fixed-window GraphSAGE co-location estimate
+0.062             analysis_p2b_e38.csv                       fixed-window P2b_e38 test prior
+0.089 analysis_amlsim_config_audit.csv                   erroneous 20K AMLSim P2b test prior
+0.100 analysis_amlsim_config_audit.csv             erroneous 20K AMLSim GraphSAGE P2b PR-AUC
+0.124 analysis_amlsim_config_audit.csv               erroneous 20K AMLSim XGBoost P2b PR-AUC
+0.359 analysis_amlsim_config_audit.csv                    corrected 5K AMLSim P2b test prior
+0.500          analysis_fixed_view.csv                 corrected AMLSim GraphSAGE P2b PR-AUC
+0.578          analysis_fixed_view.csv                   corrected AMLSim XGBoost P2b PR-AUC
+0.499         two-seed appendix tables                 coincidental LOCAL temporalsage value
+0.628        Weber et al. 2019 Table 1              published GCN illicit F1 external anchor
+0.788        Weber et al. 2019 Table 1    published random-forest illicit F1 external anchor
+0.696                  summary.csv E26                                      re-run GCN P1 F1
+0.217                  summary.csv E26                                      re-run GCN P4 F1
+  nan                  fixed-view CSVs                              fixed-view TCL component
+0.501                  fixed-view CSVs                              fixed-view TCL component
+0.502                  fixed-view CSVs                              fixed-view TCL component
+0.218                  fixed-view CSVs                              fixed-view TCL component
+0.352                  fixed-view CSVs                              fixed-view TCL component
+0.328                  fixed-view CSVs                              fixed-view TCL component
+0.495                  fixed-view CSVs                              fixed-view TCL component
+0.400                  fixed-view CSVs                              fixed-view TCL component
+0.406  analysis_timestep_weighting.csv                          P4_GraphSAGE step macro mean
+0.678  analysis_timestep_weighting.csv                    P4_GraphSAGE illicit-weighted mean
+0.420  analysis_timestep_weighting.csv                            P4_XGBoost step macro mean
+0.710  analysis_timestep_weighting.csv                      P4_XGBoost illicit-weighted mean
+0.380         fixed-view decomposition     Elliptic2 full-to-local feature-view contribution
+
+FIXED VIEW
+     graph               model p1_random p2_chrono p2b_block delta tcl_delta lift_delta split_lift p1_lift p2b_lift rel_split rel_co prior_p1 prior_p2 prior_p2b
+ Elliptic           GraphSAGE     0.919     0.501     0.898 0.418     0.397      0.363      0.384   0.822    0.801     0.467  0.453    0.097    0.063     0.097
+ Elliptic             XGBoost     0.985     0.725     0.982 0.260     0.257      0.223      0.226   0.888    0.885     0.255  0.252    0.097    0.063     0.097
+   AMLSim           GraphSAGE     0.520     0.218     0.500 0.302     0.282      0.064      0.085   0.162    0.141     0.525  0.454    0.358    0.141     0.359
+   AMLSim             XGBoost     0.590     0.328     0.578 0.262     0.250      0.032      0.045   0.232    0.219     0.194  0.146    0.358    0.141     0.359
+Elliptic2 Logistic regression     0.144     0.106     0.150 0.038     0.044      0.038      0.033   0.121    0.126     0.273  0.302    0.023    0.018     0.024
+Elliptic2             XGBoost     0.504     0.400     0.495 0.104     0.095      0.089      0.099   0.481    0.471     0.206  0.189    0.023    0.018     0.024
+
+INTERVALS
+             context lower upper                   source
+   post43_graphsage 0.010 0.307 analysis_timestep_pr.csv
+     post43_xgboost 0.008 0.258 analysis_timestep_pr.csv
+calibrated_sage_ece 0.027 0.032 analysis_calibration.csv
+  racsage_full_gate 0.435 0.493     analysis_racsage.csv

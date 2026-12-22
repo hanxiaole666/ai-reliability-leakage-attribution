@@ -1,0 +1,27 @@
+[2026-11-29T17:04:56] LAUNCH suite=E2 mode=elliptic seeds=[0] force=False
+[2026-11-29T17:04:56] DATA_RESOLVED=elliptic
+[2026-11-29T17:05:06] SUITE E2: 10 cells
+[2026-11-29T17:05:06] START E2_lr/seed_0 model=lr view=FULL protocol=P4
+[2026-11-29T17:05:07] DONE  E2_lr/seed_0 PR-AUC=0.1710 secs=1.1
+[2026-11-29T17:05:07] START E2_rf/seed_0 model=rf view=FULL protocol=P4
+[2026-11-29T17:05:11] DONE  E2_rf/seed_0 PR-AUC=0.6892 secs=4.3
+[2026-11-29T17:05:11] START E2_extratrees/seed_0 model=extratrees view=FULL protocol=P4
+[2026-11-29T17:05:15] DONE  E2_extratrees/seed_0 PR-AUC=0.7300 secs=3.1
+[2026-11-29T17:05:15] START E2_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-29T17:05:19] DONE  E2_xgb/seed_0 PR-AUC=0.7227 secs=3.7
+[2026-11-29T17:05:19] START E2_lgbm/seed_0 model=lgbm view=FULL protocol=P4
+[2026-11-29T17:05:22] DONE  E2_lgbm/seed_0 PR-AUC=0.7246 secs=3.5
+[2026-11-29T17:05:22] START E2_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-29T17:05:26] DONE  E2_sage/seed_0 PR-AUC=0.2024 secs=1.7
+[2026-11-29T17:05:26] START E2_gcn/seed_0 model=gcn view=LOCAL protocol=P4
+[2026-11-29T17:05:28] DONE  E2_gcn/seed_0 PR-AUC=0.1873 secs=1.4
+[2026-11-29T17:05:28] START E2_gat/seed_0 model=gat view=LOCAL protocol=P4
+[2026-11-29T17:05:29] DONE  E2_gat/seed_0 PR-AUC=0.1421 secs=0.9
+[2026-11-29T17:05:29] START E2_mlp/seed_0 model=mlp view=LOCAL protocol=P4
+[2026-11-29T17:05:29] DONE  E2_mlp/seed_0 PR-AUC=0.1337 secs=0.2
+[2026-11-29T17:05:29] START E2_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-29T17:05:31] DONE  E2_racsage/seed_0 PR-AUC=0.1973 secs=0.8
+[2026-11-29T17:05:31] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_fullbatch\summary.csv
+[2026-11-29T17:05:35] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_fullbatch\analysis_feature_provenance.csv
+[2026-11-29T17:05:36] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_fullbatch\analysis_resources.csv
+[2026-11-29T17:05:36] FINISHED

@@ -1,0 +1,44 @@
+# Pre-registered experiment matrix (mirror of C1_CCF-A实验设计方案与评审优化建议.md)
+primary_endpoint: "P4 protocol test-set AUPRC"
+seeds_primary: [0,1,2,3,4,5,6,7,8,9]   # >=7 required: 5-seed Wilcoxon min p = 0.0625
+seeds_ablation: [0,1,2,3,4]
+bootstrap:
+  type: "paired block bootstrap by time step"
+  n_boot: 10000            # local validation used 2000 for speed
+  alpha: 0.05
+multiple_comparison: Holm
+
+protocols:
+  P1: {split: random, edges: symmetrized, features: FULL_165, role: diagnostic}
+  P2: {split: chronological_27_10_12, edges: symmetrized, features: FULL_165, role: diagnostic}
+  P3: {split: chronological_27_10_12, edges: past_only, features: FULL_165, role: diagnostic}
+  P4: {split: chronological_27_10_12, edges: past_only, features: LOCAL_93, role: PRIMARY}
+
+suites:
+  E0: {type: audit, output: data_audit.json, assertions: 6}
+  E1: {cells: "4 protocols x 2 models x 7 seeds", output: analysis_leakage.csv}
+  E2: {cells: "10 models x 7 seeds", output: summary.csv}
+  E3: {cells: "3 views x 4 models x 7 seeds", output: summary.csv}
+  E4: {cells: "5 perturbations x 3 models x 7 seeds", output: summary.csv}
+  E5: {cells: "3 models x 7 seeds", output: analysis_calibration.csv}
+  E6: {type: analysis, output: analysis_feature_provenance.csv,
+       purpose: "correlate 72 aggregate features with past vs future neighbour means"}
+  E7: {cells: "4 neighbor budgets x 3 depths + 4 widths + 6 aggregator settings x seeds",
+       output: summary.csv, note: "full neighborhood encoded as num_neighbors=-1"}
+  E8: {cells: "3 models x seeds", output: analysis_counterfactual.csv,
+       purpose: "prediction change when all incoming edges are removed"}
+  E9: {type: analysis, output: analysis_significance.csv,
+       tests: [exact Wilcoxon, exact McNemar, Holm]}
+  E10: {cells: "3 models x 2 repetitions x seeds", output: analysis_reproducibility.csv}
+  E11: {cells: "graph-statistics baseline + ExtraTrees + XGBoost", output: summary.csv}
+
+metrics:
+  primary: pr_auc
+  secondary: [roc_auc, f1, recall, recall_at_precision_0.9,
+              precision_at_50, precision_at_100, precision_at_500, brier, ece]
+  cost: [parameters, seconds, peak_ram_mb, peak_vram_mb]
+
+local_validation_note: >
+  The runs/ directory contains TOY-GRAPH pipeline-validation data (3 epochs,
+  synthetic forward-looking aggregate features). These numbers are NOT scientific
+  results and must not be quoted in a manuscript.

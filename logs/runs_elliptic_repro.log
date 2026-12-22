@@ -1,0 +1,14 @@
+[2026-11-28T01:10:37] LAUNCH suite=E5 mode=elliptic seeds=[0] force=True
+[2026-11-28T01:10:37] DATA_RESOLVED=elliptic
+[2026-11-28T01:10:47] SUITE E5: 3 cells
+[2026-11-28T01:10:47] START E5_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T01:10:51] DONE  E5_xgb/seed_0 PR-AUC=0.7227 secs=3.6
+[2026-11-28T01:10:51] START E5_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T01:11:19] DONE  E5_sage/seed_0 PR-AUC=0.5959 secs=24.7
+[2026-11-28T01:11:19] START E5_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-28T01:11:37] DONE  E5_racsage/seed_0 PR-AUC=0.5572 secs=17.5
+[2026-11-28T01:11:37] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_repro\summary.csv
+[2026-11-28T01:11:37] CALIBRATION_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_repro\analysis_calibration.csv
+[2026-11-28T01:11:41] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_repro\analysis_feature_provenance.csv
+[2026-11-28T01:11:41] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_repro\analysis_resources.csv
+[2026-11-28T01:11:41] FINISHED

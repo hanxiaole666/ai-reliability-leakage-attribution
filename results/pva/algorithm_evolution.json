@@ -1,0 +1,24 @@
+{
+  "dspy_available": true,
+  "diagnosis": [
+    "Validation-only Platt leaves an ECE gap of 0.0084 under prior shift",
+    "EM improves over Platt in 95% of seeds"
+  ],
+  "options": {
+    "baseline_always_platt": {
+      "mean_test_ece": 0.03055234325326861,
+      "n": 20
+    },
+    "candidate_always_em": {
+      "mean_test_ece": 0.02218397236320607,
+      "n": 20
+    },
+    "candidate_adaptive_threshold": {
+      "mean_test_ece": 0.025659054090747285,
+      "n": 20
+    }
+  },
+  "selected": "candidate_always_em",
+  "complexity": "O(K*N)",
+  "note": "LM-driven DSPy optimisation requires an LLM API key, which is not available in this environment. This offline run uses DSPy data abstractions and a deterministic optimiser over real ECE data."
+}

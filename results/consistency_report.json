@@ -1,0 +1,564 @@
+{
+  "generated_at": "2026-12-01T01:25:38",
+  "runs_dir": "runs_elliptic",
+  "manuscript": "D:\\Financial Micro-Modelling Project\\GraphSAGE-Out-of-hours-verification\\ccfa_pipeline\\manuscript\\draft_filled.md",
+  "result_catalog": {
+    "analysis_amlsim_config_audit.csv": {
+      "sha256": "e0803bc0b3c63d211abea872f88d761be70c03aedcbb2947014a2a4b104f9559",
+      "bytes": 198,
+      "rows": 4,
+      "columns": [
+        "model",
+        "run",
+        "nodes",
+        "test_prior",
+        "pr_auc"
+      ]
+    },
+    "analysis_amlsim_excluded.csv": {
+      "sha256": "2726692c4d226a8d5dbafc1c1c34cf8821593c10598343da0aeecdef02535afa",
+      "bytes": 270,
+      "rows": 2,
+      "columns": [
+        "model",
+        "full_pr_auc",
+        "full_sd",
+        "test_prior",
+        "local_pr_auc",
+        "local_sd"
+      ]
+    },
+    "analysis_amlsim_fold_sizes.csv": {
+      "sha256": "cba3f7e9d66e059403e9bd96b9d78429483370c59538177b0d5200737ee624fa",
+      "bytes": 218,
+      "rows": 3,
+      "columns": [
+        "protocol",
+        "train_nodes",
+        "train_positives",
+        "test_nodes",
+        "test_positives",
+        "test_prior"
+      ]
+    },
+    "analysis_amlsim_priors.csv": {
+      "sha256": "947cda5ea79b25693849fd677a6d197b2e1181d8c91ef42e5487e800c11ba7dc",
+      "bytes": 167,
+      "rows": 6,
+      "columns": [
+        "protocol",
+        "test_prior"
+      ]
+    },
+    "analysis_calibration.csv": {
+      "sha256": "72b90fcd06181bbba95af4314059d9af57f3a78976d30ee1396d16c0cf9bbf2a",
+      "bytes": 1657,
+      "rows": 9,
+      "columns": [
+        "model",
+        "method",
+        "fit_set",
+        "n_bins",
+        "ece_definition",
+        "pr_auc",
+        "brier",
+        "ece",
+        "platt_a",
+        "platt_b"
+      ]
+    },
+    "analysis_counterfactual.csv": {
+      "sha256": "fdaa5284f7b4885443df085942648e063e6895af2bd9dae7f5da67743b06ea58",
+      "bytes": 162,
+      "rows": 2,
+      "columns": [
+        "model",
+        "n_seeds",
+        "mean_edge_removal_delta",
+        "std_edge_removal_delta"
+      ]
+    },
+    "analysis_crossref_numbers.csv": {
+      "sha256": "3beaaffe5ab5b10eafdc2e578f2b89fa075110da19492bbfcf152a33583a5e1c",
+      "bytes": 5004,
+      "rows": 74,
+      "columns": [
+        "value",
+        "source",
+        "definition"
+      ]
+    },
+    "analysis_decomposition.csv": {
+      "sha256": "97fb463efc42f8f80d441c845c783d611031f24c47046262b83ffd4d3975f588",
+      "bytes": 728,
+      "rows": 4,
+      "columns": [
+        "component",
+        "a",
+        "b",
+        "n_seeds",
+        "delta_mean",
+        "ci_low",
+        "ci_high",
+        "prior_a",
+        "prior_b"
+      ]
+    },
+    "analysis_decomposition_30.csv": {
+      "sha256": "33077e6c4c0565029378bf353d15f62d3f359dd865fbe7bcc8cff9c6ebe28d34",
+      "bytes": 296,
+      "rows": 3,
+      "columns": [
+        "component",
+        "n_seeds",
+        "delta_mean",
+        "ci_low",
+        "ci_high"
+      ]
+    },
+    "analysis_elliptic2_priors.csv": {
+      "sha256": "fc50e5a884332b6933d89e00435238cdf4d7fc8b4fe360b85cd5f6bc4c10b547",
+      "bytes": 282,
+      "rows": 6,
+      "columns": [
+        "protocol",
+        "test_prior",
+        "test_positives",
+        "test_nodes"
+      ]
+    },
+    "analysis_feature_provenance.csv": {
+      "sha256": "cb3d30ee892e385da50d6c046ecc0665624a67ab39a8b8966fb6519ccba02a50",
+      "bytes": 164,
+      "rows": 2,
+      "columns": [
+        "group",
+        "n_features",
+        "mean_abs_corr",
+        "max_abs_corr"
+      ]
+    },
+    "analysis_feature_sanity.csv": {
+      "sha256": "48cba2b9dc13fd1af3c78e793f8e5d1d1a6c4f12994290a10be8e95a03c33547",
+      "bytes": 651,
+      "rows": 9,
+      "columns": [
+        "check",
+        "block",
+        "mean_mi",
+        "sum_mi",
+        "mean_abs",
+        "std_mean",
+        "label",
+        "test_pr_auc"
+      ]
+    },
+    "analysis_feature_sanity_v2.csv": {
+      "sha256": "ac44b89d4b8af3b2a73d0fcc0559c3a89f4949925baf57283a89a89f68237cfb",
+      "bytes": 1230,
+      "rows": 8,
+      "columns": [
+        "dataset",
+        "view",
+        "best_C",
+        "val_pr_auc",
+        "test_pr_auc",
+        "path"
+      ]
+    },
+    "analysis_fixed_priors.csv": {
+      "sha256": "7f247be19c694161155f2c7e955ff82eabb0187b41f1feb7384be026ad0db8b7",
+      "bytes": 489,
+      "rows": 6,
+      "columns": [
+        "graph",
+        "model",
+        "prior_p1",
+        "prior_p2",
+        "prior_p2b"
+      ]
+    },
+    "analysis_fixed_view.csv": {
+      "sha256": "8bbd4b19783a62b303c9803e82a00e08dbdfe6e94b0b850fec4b8ac3496925bb",
+      "bytes": 921,
+      "rows": 6,
+      "columns": [
+        "graph",
+        "model",
+        "p1_random",
+        "p2_chrono",
+        "p2b_block",
+        "delta",
+        "tcl_delta",
+        "residual_split",
+        "tcl_share_raw",
+        "lift_delta",
+        "split_lift",
+        "p1_lift",
+        "p2b_lift",
+        "rel_split",
+        "rel_co",
+        "lift_share",
+        "prior_p1",
+        "prior_p2",
+        "prior_p2b"
+      ]
+    },
+    "analysis_full_collapse.csv": {
+      "sha256": "68517305239110cef1b7b929cb97ddba4e0f00a2abf13b668f1fdbd698204fb3",
+      "bytes": 4963,
+      "rows": 120,
+      "columns": [
+        "transform",
+        "model",
+        "seed",
+        "pr_auc"
+      ]
+    },
+    "analysis_full_collapse_features.csv": {
+      "sha256": "7a8fd675905685b15085b17bea14670c43401eb4781a4d6ce0528d746835d6ad",
+      "bytes": 303,
+      "rows": 2,
+      "columns": [
+        "block",
+        "columns",
+        "mean_std",
+        "median_std",
+        "p95_std",
+        "max_std",
+        "p95_abs",
+        "max_abs",
+        "near_constant_frac",
+        "exact_duplicate_columns"
+      ]
+    },
+    "analysis_full_collapse_summary.csv": {
+      "sha256": "60ac05ee4c765d86b22efd870e298ce36e9359ee425d557c6cc0dc2ead5c163f",
+      "bytes": 744,
+      "rows": 12,
+      "columns": [
+        "transform",
+        "model",
+        "mean",
+        "std"
+      ]
+    },
+    "analysis_interval_checks.csv": {
+      "sha256": "c835c16a91fbd7c3ea09f05470177495a4061f1d7bc1250c9ba008e0ce02881f",
+      "bytes": 249,
+      "rows": 4,
+      "columns": [
+        "context",
+        "lower",
+        "upper",
+        "source"
+      ]
+    },
+    "analysis_leakage.csv": {
+      "sha256": "a16b4d231f361012efc0db2dcd4a967a4d50d6e2e1bdb68ef5ccece61f097be5",
+      "bytes": 5129,
+      "rows": 40,
+      "columns": [
+        "protocol",
+        "seed",
+        "test_prior",
+        "sage_pr_auc",
+        "xgb_pr_auc",
+        "sage_minus_xgb",
+        "ci_low",
+        "ci_high"
+      ]
+    },
+    "analysis_lfeat.csv": {
+      "sha256": "c6f8373f873ac2ccd403e8d2f366c98d18237913b6834ecfe67d775e90d888b4",
+      "bytes": 292,
+      "rows": 3,
+      "columns": [
+        "source",
+        "mean_r2",
+        "median_r2",
+        "mean_abs_corr",
+        "n_columns"
+      ]
+    },
+    "analysis_model_comparison.csv": {
+      "sha256": "d4c152267bd2f8f098f4a5a0e4220cebb6cfca24a0046be4d2bb9b4b04b535c8",
+      "bytes": 604,
+      "rows": 9,
+      "columns": [
+        "model",
+        "mean",
+        "sd",
+        "secs"
+      ]
+    },
+    "analysis_number_conventions.csv": {
+      "sha256": "e23bc482b265e578478d33da5ac6875397d01d5b0bb3557eea362c566fd6dcc8",
+      "bytes": 4821,
+      "rows": 41,
+      "columns": [
+        "number",
+        "meaning",
+        "view",
+        "protocol",
+        "test_prior",
+        "seeds",
+        "source",
+        "note"
+      ]
+    },
+    "analysis_p2b_e38.csv": {
+      "sha256": "872d0a0f27ada0f56cac2c6a6ba413f78474501dee4b55ff7a0e4cb4bb6523d9",
+      "bytes": 323,
+      "rows": 2,
+      "columns": [
+        "model",
+        "p2_pr_auc",
+        "p2b_e38_pr_auc",
+        "delta",
+        "p2_prior",
+        "p2b_e38_prior",
+        "p2_test_pos",
+        "p2b_e38_test_pos"
+      ]
+    },
+    "analysis_p2p3.csv": {
+      "sha256": "fc414156b60c10eeacb53afc5c82e9b8cfdb01437d1125497f64ace764029e05",
+      "bytes": 645,
+      "rows": 10,
+      "columns": [
+        "seed",
+        "p2",
+        "p3",
+        "diff"
+      ]
+    },
+    "analysis_positive_control.csv": {
+      "sha256": "ea0e1254ab2cbce4939b7209488c8a354762d5da1115d3fe633c136d8688b4af",
+      "bytes": 1196,
+      "rows": 11,
+      "columns": [
+        "probe",
+        "condition",
+        "mean",
+        "sd",
+        "threshold_95",
+        "detected",
+        "intensity"
+      ]
+    },
+    "analysis_prior_shift_calibration.csv": {
+      "sha256": "58e2a6fd5354aa202e4fe7ce6161bb71590b3d522d5487de4771052d6a8e6549",
+      "bytes": 436,
+      "rows": 4,
+      "columns": [
+        "model",
+        "method",
+        "source_prior",
+        "target_prior",
+        "brier",
+        "ece"
+      ]
+    },
+    "analysis_racsage.csv": {
+      "sha256": "225dbc23a778aca3105d7b54a346597827697c18159919705e4d3daa29bd0b10",
+      "bytes": 1081,
+      "rows": 10,
+      "columns": [
+        "a",
+        "b",
+        "n_seeds",
+        "mean_delta",
+        "ci_low",
+        "ci_high",
+        "wilcoxon_p",
+        "wilcoxon_min_possible_p"
+      ]
+    },
+    "analysis_reproducibility.csv": {
+      "sha256": "9037705ce65ca78838f2a8c1e23c79481d5cf0a332b823abd2b3ff286a145295",
+      "bytes": 395,
+      "rows": 6,
+      "columns": [
+        "model",
+        "seed",
+        "pr_auc_A",
+        "pr_auc_B",
+        "pr_auc_abs_diff",
+        "max_prob_abs_diff"
+      ]
+    },
+    "analysis_resources.csv": {
+      "sha256": "a76060b0051b4fe207ad282b8ed139b4a778de92ee926fe27f8cf9028895646b",
+      "bytes": 93,
+      "rows": 2,
+      "columns": [
+        "exp_id",
+        "seconds",
+        "peak_vram_mb"
+      ]
+    },
+    "analysis_significance.csv": {
+      "sha256": "0d80042cedb7f9bd97939b8267f00a25f9a01110d6d59b77bfcae699cac99bf6",
+      "bytes": 1019,
+      "rows": 9,
+      "columns": [
+        "model",
+        "reference",
+        "n_seeds",
+        "mean_delta_pr_auc",
+        "wilcoxon_p",
+        "wilcoxon_min_possible_p",
+        "mcnemar_p",
+        "mcnemar_threshold",
+        "discordant",
+        "wilcoxon_p_holm",
+        "mcnemar_p_holm"
+      ]
+    },
+    "analysis_significance_local.csv": {
+      "sha256": "5a56e85e3855014e6ec72183ce2f277248401e51e2fe36f99ee3251e4eef35f6",
+      "bytes": 1120,
+      "rows": 8,
+      "columns": [
+        "model",
+        "reference",
+        "n_seeds",
+        "mean_delta_pr_auc",
+        "display_delta_pr_auc",
+        "wilcoxon_p",
+        "wilcoxon_min_possible_p",
+        "mcnemar_p",
+        "mcnemar_threshold",
+        "discordant",
+        "wilcoxon_p_holm",
+        "mcnemar_p_holm"
+      ]
+    },
+    "analysis_split_control.csv": {
+      "sha256": "99c8ddd836308048f555b6e205e3c065f48f61b5fcfe85c48cd9e55e257d2c97",
+      "bytes": 603,
+      "rows": 6,
+      "columns": [
+        "exp",
+        "n",
+        "pr_auc",
+        "sd",
+        "prior",
+        "norm_ap"
+      ]
+    },
+    "analysis_ssot.csv": {
+      "sha256": "0529fe3c91c9800e058ed444441d26f719ab3c26431474004193359ebcaea50a",
+      "bytes": 665,
+      "rows": 11,
+      "columns": [
+        "exp_id",
+        "n",
+        "mean",
+        "sd"
+      ]
+    },
+    "analysis_time_feature_check.csv": {
+      "sha256": "5ccd898a0818118d3c1674cc35bc5f22e0c04bffa63f32ac8c4d1887c093e749",
+      "bytes": 347,
+      "rows": 4,
+      "columns": [
+        "check",
+        "value",
+        "detail"
+      ]
+    },
+    "analysis_timestep_pr.csv": {
+      "sha256": "f6a5478f3ebc6bf083cdb5c3a216a67b78b796c0d6768581899ed988ab8e5968",
+      "bytes": 596,
+      "rows": 12,
+      "columns": [
+        "step",
+        "n_illicit",
+        "P4_GraphSAGE",
+        "P4_XGBoost"
+      ]
+    },
+    "analysis_timestep_weighting.csv": {
+      "sha256": "7667dd3efcb0eac1f735bcd3246ec548bc04312fe2dad04efe573d788d2b97a8",
+      "bytes": 234,
+      "rows": 2,
+      "columns": [
+        "model",
+        "pooled_mean",
+        "step_macro_mean",
+        "illicit_weighted_mean",
+        "same_counts_all_seeds"
+      ]
+    },
+    "E16_seed_detail.csv": {
+      "sha256": "89a0e6ede969e153f840e25461d1066cb9c55153d4da4437aed02fc634b50db4",
+      "bytes": 3226,
+      "rows": 60,
+      "columns": [
+        "exp_id",
+        "seed",
+        "pr_auc",
+        "gate_mean"
+      ]
+    },
+    "summary.csv": {
+      "sha256": "b80e92a06b82b14b4aa6bfd4f3ed1657803d0b98b4f015b127e5fbe7a7221d1f",
+      "bytes": 241207,
+      "rows": 1047,
+      "columns": [
+        "exp_id",
+        "seed",
+        "model",
+        "view",
+        "protocol",
+        "perturb",
+        "pr_auc",
+        "roc_auc",
+        "f1",
+        "recall",
+        "recall_at_precision_0.9",
+        "precision_at_50",
+        "precision_at_100",
+        "precision_at_500",
+        "brier",
+        "ece",
+        "edge_counterfactual_delta",
+        "gate_mean",
+        "peak_vram_mb",
+        "seconds",
+        "completed"
+      ]
+    }
+  },
+  "experiment_cells": {
+    "total": 1047,
+    "completed": 1047
+  },
+  "unresolved_placeholders": [],
+  "text_placeholders": [],
+  "markdown_bold_in_tex": [],
+  "table_qa": [],
+  "table_structure_qa": [],
+  "cross_reference_gaps": [],
+  "table_anchor_gaps": [],
+  "unescaped_percent": [],
+  "figure_source_gaps": [],
+  "uncited_figure_gaps": [],
+  "overfull_hbox": [],
+  "interval_gaps": [],
+  "extra_runs": {
+    "runs_amlsim": {
+      "ready": true,
+      "cells": 140,
+      "source": "AMLSim 20K_fanin200cycle200"
+    },
+    "runs_elliptic2_v2": {
+      "ready": true,
+      "cells": 120,
+      "source": "Elliptic2 labeled address-cluster subgraphs"
+    }
+  },
+  "submission_ready": true
+}

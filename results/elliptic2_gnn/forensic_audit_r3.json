@@ -1,0 +1,164 @@
+[
+  {
+    "audit_id": "F3-1",
+    "status": "passed",
+    "claim_pointer": "E40 gaps 0.0653/0.1275/0.0444/0.0178",
+    "evidence_pointer": "analysis_elliptic2_gnn_full.csv",
+    "check": "recompute 10-seed paired means",
+    "result": "0.0653/0.1275/0.0444/0.0178",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-2",
+    "status": "passed",
+    "claim_pointer": "positive-in-seeds counts 10/10,9/10,6/10",
+    "evidence_pointer": "E40 CSV",
+    "check": "count positive paired differences",
+    "result": "10/10/9/6",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-3",
+    "status": "passed",
+    "claim_pointer": "E40 GPU device, n=5526, prior~0.462",
+    "evidence_pointer": "E40 CSV",
+    "check": "device/n/prior recompute",
+    "result": "['cuda']/5526.0/0.4619",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-4",
+    "status": "passed",
+    "claim_pointer": "no stale no-GNN claim; E40 present",
+    "evidence_pointer": "PDF text",
+    "check": "normalized substring check",
+    "result": "stale=False, E40=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-5",
+    "status": "passed",
+    "claim_pointer": "abstract identification-boundary language",
+    "evidence_pointer": "PDF text",
+    "check": "three-phrase check",
+    "result": "True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-6",
+    "status": "passed",
+    "claim_pointer": "E40 table states case-control and prior",
+    "evidence_pointer": "PDF text",
+    "check": "caption transparency check",
+    "result": "True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-7",
+    "status": "passed",
+    "claim_pointer": "no internal/defensive language",
+    "evidence_pointer": "PDF text",
+    "check": "regex scan",
+    "result": "hits=[]",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-8",
+    "status": "passed",
+    "claim_pointer": "reference metadata clean",
+    "evidence_pointer": "references.bib",
+    "check": "Daubert complete + no dup notes",
+    "result": "True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-9",
+    "status": "passed",
+    "claim_pointer": "traceability map 15/15 incl E40",
+    "evidence_pointer": "traceability_map.json",
+    "check": "all_verified and count",
+    "result": "True/19",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-10",
+    "status": "passed",
+    "claim_pointer": "E50 VALID reachable + confound honestly framed (lift, no detection claim)",
+    "evidence_pointer": "runs_amlsim_valid/*",
+    "check": "certificate status + confound/lift language + no legacy overclaim",
+    "result": "verdict=VALID strict=True gap=0.0264 pos=10 lift=True honest=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-11",
+    "status": "passed",
+    "claim_pointer": "E60 masked-training null reported honestly",
+    "evidence_pointer": "runs_cert_masked/*",
+    "check": "recompute deployment drops + null language in prose",
+    "result": "sym_drop=-0.0036 cert_drop=-0.0004 honest=False",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-12",
+    "status": "passed",
+    "claim_pointer": "all BibTeX keys covered by verification report",
+    "evidence_pointer": "references.bib + REFERENCES_VERIFIED.md",
+    "check": "literal key coverage + count claim",
+    "result": "keys=39 uncovered=[]",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-13",
+    "status": "passed",
+    "claim_pointer": "VALID attainability scoped: real graphs zero, P4v auxiliary simulator",
+    "evidence_pointer": "PDF text",
+    "check": "scope-consistency check",
+    "result": "scoped=True, no_mislabel=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-14",
+    "status": "passed",
+    "claim_pointer": "E50b within-graph count-matched contrast (0.0200 vs 0.1042 unmatched)",
+    "evidence_pointer": "runs_amlsim_tcl/*",
+    "check": "recompute both contrasts + honest framing in prose",
+    "result": "unmatched=0.1042 count_matched=0.0200 within_graph=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-15",
+    "status": "passed",
+    "claim_pointer": "six report-level fixes present, legacy claims absent",
+    "evidence_pointer": "PDF text",
+    "check": "cross-check all six edits",
+    "result": "delta_excess=True no_5.02=True within_graph=True strictY=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-16",
+    "status": "passed",
+    "claim_pointer": "v42 seven report fixes present (dual pop / 94% / sign-only / seed / CI)",
+    "evidence_pointer": "PDF text",
+    "check": "cross-check all seven v42 edits",
+    "result": "dualpop=True 94pct=True signonly=True lowerbound=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-17",
+    "status": "passed",
+    "claim_pointer": "v43 cross-ref root fix (Table prefix) + rel TCL label + typo + paired test",
+    "evidence_pointer": "PDF text",
+    "check": "Table-prefix count + legacy bare refs absent + paired CI present",
+    "result": "table_N=109 relTCL=True paired=True",
+    "impact": "none"
+  },
+  {
+    "audit_id": "F3-18",
+    "status": "passed",
+    "claim_pointer": "appendix C before references; declarations + data/code statement present",
+    "evidence_pointer": "PDF text",
+    "check": "structural order + required declarations",
+    "result": "appendix_C_at=108294 refs_at=112142 order_ok=True credit=True",
+    "impact": "none"
+  }
+]

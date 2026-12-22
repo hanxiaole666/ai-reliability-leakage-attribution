@@ -1,0 +1,24 @@
+[2026-11-27T22:40:16] LAUNCH suite=E1 mode=elliptic seeds=[0] force=True
+[2026-11-27T22:40:16] DATA_RESOLVED=elliptic
+[2026-11-27T22:40:26] SUITE E1: 8 cells
+[2026-11-27T22:40:26] START E1_P1_sage/seed_0 model=sage view=FULL protocol=P1
+[2026-11-27T22:42:02] DONE  E1_P1_sage/seed_0 PR-AUC=0.9040 secs=94.1
+[2026-11-27T22:42:02] START E1_P1_xgb/seed_0 model=xgb view=FULL protocol=P1
+[2026-11-27T22:42:07] DONE  E1_P1_xgb/seed_0 PR-AUC=0.9857 secs=5.1
+[2026-11-27T22:42:07] START E1_P2_sage/seed_0 model=sage view=FULL protocol=P2
+[2026-11-27T22:43:07] DONE  E1_P2_sage/seed_0 PR-AUC=0.5838 secs=59.1
+[2026-11-27T22:43:07] START E1_P2_xgb/seed_0 model=xgb view=FULL protocol=P2
+[2026-11-27T22:43:12] DONE  E1_P2_xgb/seed_0 PR-AUC=0.7227 secs=4.6
+[2026-11-27T22:43:12] START E1_P3_sage/seed_0 model=sage view=FULL protocol=P3
+[2026-11-27T22:43:22] DONE  E1_P3_sage/seed_0 PR-AUC=0.4593 secs=10.0
+[2026-11-27T22:43:22] START E1_P3_xgb/seed_0 model=xgb view=FULL protocol=P3
+[2026-11-27T22:43:27] DONE  E1_P3_xgb/seed_0 PR-AUC=0.7227 secs=4.9
+[2026-11-27T22:43:27] START E1_P4_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-27T22:43:36] DONE  E1_P4_sage/seed_0 PR-AUC=0.6330 secs=8.9
+[2026-11-27T22:43:36] START E1_P4_xgb/seed_0 model=xgb view=LOCAL protocol=P4
+[2026-11-27T22:43:39] DONE  E1_P4_xgb/seed_0 PR-AUC=0.6908 secs=2.8
+[2026-11-27T22:43:40] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-27T22:43:44] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-27T22:43:49] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-27T22:43:49] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-27T22:43:49] FINISHED

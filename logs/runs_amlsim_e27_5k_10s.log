@@ -1,0 +1,247 @@
+[2026-11-29T23:56:59] LAUNCH suite=E27 mode=amlsim seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=True
+[2026-11-29T23:56:59] DATA_RESOLVED=amlsim
+[2026-11-29T23:56:59] SUITE E27: 120 cells
+[2026-11-29T23:56:59] START E27_P1_sage/seed_0 model=sage view=FULL protocol=P1
+[2026-11-29T23:57:37] DONE  E27_P1_sage/seed_0 PR-AUC=0.5647 secs=35.8
+[2026-11-29T23:57:37] START E27_P1_sage/seed_1 model=sage view=FULL protocol=P1
+[2026-11-29T23:58:14] DONE  E27_P1_sage/seed_1 PR-AUC=0.5558 secs=36.6
+[2026-11-29T23:58:14] START E27_P1_sage/seed_2 model=sage view=FULL protocol=P1
+[2026-11-29T23:58:44] DONE  E27_P1_sage/seed_2 PR-AUC=0.5105 secs=29.9
+[2026-11-29T23:58:44] START E27_P1_sage/seed_3 model=sage view=FULL protocol=P1
+[2026-11-29T23:59:21] DONE  E27_P1_sage/seed_3 PR-AUC=0.5694 secs=37.0
+[2026-11-29T23:59:21] START E27_P1_sage/seed_4 model=sage view=FULL protocol=P1
+[2026-11-29T23:59:58] DONE  E27_P1_sage/seed_4 PR-AUC=0.4429 secs=36.9
+[2026-11-29T23:59:58] START E27_P1_sage/seed_5 model=sage view=FULL protocol=P1
+[2026-11-30T00:00:34] DONE  E27_P1_sage/seed_5 PR-AUC=0.5734 secs=36.0
+[2026-11-30T00:00:34] START E27_P1_sage/seed_6 model=sage view=FULL protocol=P1
+[2026-11-30T00:01:12] DONE  E27_P1_sage/seed_6 PR-AUC=0.5247 secs=37.8
+[2026-11-30T00:01:12] START E27_P1_sage/seed_7 model=sage view=FULL protocol=P1
+[2026-11-30T00:01:41] DONE  E27_P1_sage/seed_7 PR-AUC=0.4337 secs=29.4
+[2026-11-30T00:01:41] START E27_P1_sage/seed_8 model=sage view=FULL protocol=P1
+[2026-11-30T00:02:19] DONE  E27_P1_sage/seed_8 PR-AUC=0.5003 secs=37.9
+[2026-11-30T00:02:19] START E27_P1_sage/seed_9 model=sage view=FULL protocol=P1
+[2026-11-30T00:02:57] DONE  E27_P1_sage/seed_9 PR-AUC=0.5212 secs=37.3
+[2026-11-30T00:02:57] START E27_P1_xgb/seed_0 model=xgb view=FULL protocol=P1
+[2026-11-30T00:02:57] DONE  E27_P1_xgb/seed_0 PR-AUC=0.5682 secs=0.7
+[2026-11-30T00:02:57] START E27_P1_xgb/seed_1 model=xgb view=FULL protocol=P1
+[2026-11-30T00:02:58] DONE  E27_P1_xgb/seed_1 PR-AUC=0.5759 secs=0.7
+[2026-11-30T00:02:58] START E27_P1_xgb/seed_2 model=xgb view=FULL protocol=P1
+[2026-11-30T00:02:59] DONE  E27_P1_xgb/seed_2 PR-AUC=0.5501 secs=0.7
+[2026-11-30T00:02:59] START E27_P1_xgb/seed_3 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:00] DONE  E27_P1_xgb/seed_3 PR-AUC=0.6180 secs=0.7
+[2026-11-30T00:03:00] START E27_P1_xgb/seed_4 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:00] DONE  E27_P1_xgb/seed_4 PR-AUC=0.5752 secs=0.7
+[2026-11-30T00:03:00] START E27_P1_xgb/seed_5 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:01] DONE  E27_P1_xgb/seed_5 PR-AUC=0.6103 secs=0.7
+[2026-11-30T00:03:01] START E27_P1_xgb/seed_6 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:02] DONE  E27_P1_xgb/seed_6 PR-AUC=0.6170 secs=0.8
+[2026-11-30T00:03:02] START E27_P1_xgb/seed_7 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:03] DONE  E27_P1_xgb/seed_7 PR-AUC=0.5724 secs=0.8
+[2026-11-30T00:03:03] START E27_P1_xgb/seed_8 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:03] DONE  E27_P1_xgb/seed_8 PR-AUC=0.5923 secs=0.6
+[2026-11-30T00:03:03] START E27_P1_xgb/seed_9 model=xgb view=FULL protocol=P1
+[2026-11-30T00:03:04] DONE  E27_P1_xgb/seed_9 PR-AUC=0.6221 secs=0.6
+[2026-11-30T00:03:04] START E27_P2_sage/seed_0 model=sage view=FULL protocol=P2
+[2026-11-30T00:03:43] DONE  E27_P2_sage/seed_0 PR-AUC=0.1858 secs=38.6
+[2026-11-30T00:03:43] START E27_P2_sage/seed_1 model=sage view=FULL protocol=P2
+[2026-11-30T00:04:23] DONE  E27_P2_sage/seed_1 PR-AUC=0.2134 secs=40.3
+[2026-11-30T00:04:23] START E27_P2_sage/seed_2 model=sage view=FULL protocol=P2
+[2026-11-30T00:05:02] DONE  E27_P2_sage/seed_2 PR-AUC=0.2504 secs=39.0
+[2026-11-30T00:05:02] START E27_P2_sage/seed_3 model=sage view=FULL protocol=P2
+[2026-11-30T00:05:43] DONE  E27_P2_sage/seed_3 PR-AUC=0.1789 secs=40.5
+[2026-11-30T00:05:43] START E27_P2_sage/seed_4 model=sage view=FULL protocol=P2
+[2026-11-30T00:06:23] DONE  E27_P2_sage/seed_4 PR-AUC=0.2247 secs=40.2
+[2026-11-30T00:06:23] START E27_P2_sage/seed_5 model=sage view=FULL protocol=P2
+[2026-11-30T00:06:52] DONE  E27_P2_sage/seed_5 PR-AUC=0.1771 secs=28.5
+[2026-11-30T00:06:52] START E27_P2_sage/seed_6 model=sage view=FULL protocol=P2
+[2026-11-30T00:07:32] DONE  E27_P2_sage/seed_6 PR-AUC=0.2554 secs=40.1
+[2026-11-30T00:07:32] START E27_P2_sage/seed_7 model=sage view=FULL protocol=P2
+[2026-11-30T00:08:11] DONE  E27_P2_sage/seed_7 PR-AUC=0.2626 secs=39.3
+[2026-11-30T00:08:11] START E27_P2_sage/seed_8 model=sage view=FULL protocol=P2
+[2026-11-30T00:08:52] DONE  E27_P2_sage/seed_8 PR-AUC=0.2477 secs=40.5
+[2026-11-30T00:08:52] START E27_P2_sage/seed_9 model=sage view=FULL protocol=P2
+[2026-11-30T00:09:19] DONE  E27_P2_sage/seed_9 PR-AUC=0.1872 secs=27.2
+[2026-11-30T00:09:19] START E27_P2_xgb/seed_0 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:20] DONE  E27_P2_xgb/seed_0 PR-AUC=0.3299 secs=0.7
+[2026-11-30T00:09:20] START E27_P2_xgb/seed_1 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:20] DONE  E27_P2_xgb/seed_1 PR-AUC=0.3390 secs=0.6
+[2026-11-30T00:09:20] START E27_P2_xgb/seed_2 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:21] DONE  E27_P2_xgb/seed_2 PR-AUC=0.3210 secs=0.7
+[2026-11-30T00:09:21] START E27_P2_xgb/seed_3 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:22] DONE  E27_P2_xgb/seed_3 PR-AUC=0.3192 secs=0.6
+[2026-11-30T00:09:22] START E27_P2_xgb/seed_4 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:23] DONE  E27_P2_xgb/seed_4 PR-AUC=0.3185 secs=0.7
+[2026-11-30T00:09:23] START E27_P2_xgb/seed_5 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:23] DONE  E27_P2_xgb/seed_5 PR-AUC=0.3302 secs=0.6
+[2026-11-30T00:09:23] START E27_P2_xgb/seed_6 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:24] DONE  E27_P2_xgb/seed_6 PR-AUC=0.3304 secs=0.6
+[2026-11-30T00:09:24] START E27_P2_xgb/seed_7 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:25] DONE  E27_P2_xgb/seed_7 PR-AUC=0.3446 secs=0.6
+[2026-11-30T00:09:25] START E27_P2_xgb/seed_8 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:25] DONE  E27_P2_xgb/seed_8 PR-AUC=0.3320 secs=0.7
+[2026-11-30T00:09:25] START E27_P2_xgb/seed_9 model=xgb view=FULL protocol=P2
+[2026-11-30T00:09:26] DONE  E27_P2_xgb/seed_9 PR-AUC=0.3169 secs=0.7
+[2026-11-30T00:09:26] START E27_P3_sage/seed_0 model=sage view=FULL protocol=P3
+[2026-11-30T00:09:33] DONE  E27_P3_sage/seed_0 PR-AUC=0.2604 secs=6.8
+[2026-11-30T00:09:33] START E27_P3_sage/seed_1 model=sage view=FULL protocol=P3
+[2026-11-30T00:09:39] DONE  E27_P3_sage/seed_1 PR-AUC=0.2860 secs=6.3
+[2026-11-30T00:09:39] START E27_P3_sage/seed_2 model=sage view=FULL protocol=P3
+[2026-11-30T00:09:50] DONE  E27_P3_sage/seed_2 PR-AUC=0.2636 secs=10.3
+[2026-11-30T00:09:50] START E27_P3_sage/seed_3 model=sage view=FULL protocol=P3
+[2026-11-30T00:10:01] DONE  E27_P3_sage/seed_3 PR-AUC=0.2522 secs=10.9
+[2026-11-30T00:10:01] START E27_P3_sage/seed_4 model=sage view=FULL protocol=P3
+[2026-11-30T00:10:12] DONE  E27_P3_sage/seed_4 PR-AUC=0.2428 secs=11.1
+[2026-11-30T00:10:12] START E27_P3_sage/seed_5 model=sage view=FULL protocol=P3
+[2026-11-30T00:10:23] DONE  E27_P3_sage/seed_5 PR-AUC=0.2814 secs=11.2
+[2026-11-30T00:10:23] START E27_P3_sage/seed_6 model=sage view=FULL protocol=P3
+[2026-11-30T00:10:33] DONE  E27_P3_sage/seed_6 PR-AUC=0.2303 secs=10.4
+[2026-11-30T00:10:33] START E27_P3_sage/seed_7 model=sage view=FULL protocol=P3
+[2026-11-30T00:10:41] DONE  E27_P3_sage/seed_7 PR-AUC=0.2302 secs=7.9
+[2026-11-30T00:10:41] START E27_P3_sage/seed_8 model=sage view=FULL protocol=P3
+[2026-11-30T00:10:50] DONE  E27_P3_sage/seed_8 PR-AUC=0.2646 secs=8.1
+[2026-11-30T00:10:50] START E27_P3_sage/seed_9 model=sage view=FULL protocol=P3
+[2026-11-30T00:11:01] DONE  E27_P3_sage/seed_9 PR-AUC=0.2349 secs=11.3
+[2026-11-30T00:11:01] START E27_P3_xgb/seed_0 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:02] DONE  E27_P3_xgb/seed_0 PR-AUC=0.3299 secs=0.7
+[2026-11-30T00:11:02] START E27_P3_xgb/seed_1 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:02] DONE  E27_P3_xgb/seed_1 PR-AUC=0.3390 secs=0.7
+[2026-11-30T00:11:02] START E27_P3_xgb/seed_2 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:03] DONE  E27_P3_xgb/seed_2 PR-AUC=0.3210 secs=0.7
+[2026-11-30T00:11:03] START E27_P3_xgb/seed_3 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:04] DONE  E27_P3_xgb/seed_3 PR-AUC=0.3192 secs=0.7
+[2026-11-30T00:11:04] START E27_P3_xgb/seed_4 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:05] DONE  E27_P3_xgb/seed_4 PR-AUC=0.3185 secs=0.7
+[2026-11-30T00:11:05] START E27_P3_xgb/seed_5 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:05] DONE  E27_P3_xgb/seed_5 PR-AUC=0.3302 secs=0.7
+[2026-11-30T00:11:05] START E27_P3_xgb/seed_6 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:06] DONE  E27_P3_xgb/seed_6 PR-AUC=0.3304 secs=0.7
+[2026-11-30T00:11:06] START E27_P3_xgb/seed_7 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:07] DONE  E27_P3_xgb/seed_7 PR-AUC=0.3446 secs=0.7
+[2026-11-30T00:11:07] START E27_P3_xgb/seed_8 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:08] DONE  E27_P3_xgb/seed_8 PR-AUC=0.3320 secs=0.7
+[2026-11-30T00:11:08] START E27_P3_xgb/seed_9 model=xgb view=FULL protocol=P3
+[2026-11-30T00:11:08] DONE  E27_P3_xgb/seed_9 PR-AUC=0.3169 secs=0.7
+[2026-11-30T00:11:08] START E27_P4_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:11:19] DONE  E27_P4_sage/seed_0 PR-AUC=0.2078 secs=10.3
+[2026-11-30T00:11:19] START E27_P4_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:11:29] DONE  E27_P4_sage/seed_1 PR-AUC=0.2212 secs=10.3
+[2026-11-30T00:11:29] START E27_P4_sage/seed_2 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:11:38] DONE  E27_P4_sage/seed_2 PR-AUC=0.2413 secs=9.2
+[2026-11-30T00:11:39] START E27_P4_sage/seed_3 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:11:50] DONE  E27_P4_sage/seed_3 PR-AUC=0.2456 secs=11.1
+[2026-11-30T00:11:50] START E27_P4_sage/seed_4 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:12:01] DONE  E27_P4_sage/seed_4 PR-AUC=0.2236 secs=11.1
+[2026-11-30T00:12:01] START E27_P4_sage/seed_5 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:12:12] DONE  E27_P4_sage/seed_5 PR-AUC=0.2469 secs=11.3
+[2026-11-30T00:12:12] START E27_P4_sage/seed_6 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:12:23] DONE  E27_P4_sage/seed_6 PR-AUC=0.2336 secs=11.1
+[2026-11-30T00:12:23] START E27_P4_sage/seed_7 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:12:34] DONE  E27_P4_sage/seed_7 PR-AUC=0.2057 secs=11.1
+[2026-11-30T00:12:34] START E27_P4_sage/seed_8 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:12:44] DONE  E27_P4_sage/seed_8 PR-AUC=0.2219 secs=9.1
+[2026-11-30T00:12:44] START E27_P4_sage/seed_9 model=sage view=LOCAL protocol=P4
+[2026-11-30T00:12:50] DONE  E27_P4_sage/seed_9 PR-AUC=0.2423 secs=6.7
+[2026-11-30T00:12:50] START E27_P4_xgb/seed_0 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:51] DONE  E27_P4_xgb/seed_0 PR-AUC=0.1455 secs=0.4
+[2026-11-30T00:12:51] START E27_P4_xgb/seed_1 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:51] DONE  E27_P4_xgb/seed_1 PR-AUC=0.1431 secs=0.4
+[2026-11-30T00:12:51] START E27_P4_xgb/seed_2 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:52] DONE  E27_P4_xgb/seed_2 PR-AUC=0.1421 secs=0.4
+[2026-11-30T00:12:52] START E27_P4_xgb/seed_3 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:52] DONE  E27_P4_xgb/seed_3 PR-AUC=0.1438 secs=0.4
+[2026-11-30T00:12:52] START E27_P4_xgb/seed_4 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:53] DONE  E27_P4_xgb/seed_4 PR-AUC=0.1433 secs=0.4
+[2026-11-30T00:12:53] START E27_P4_xgb/seed_5 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:53] DONE  E27_P4_xgb/seed_5 PR-AUC=0.1437 secs=0.4
+[2026-11-30T00:12:53] START E27_P4_xgb/seed_6 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:53] DONE  E27_P4_xgb/seed_6 PR-AUC=0.1452 secs=0.4
+[2026-11-30T00:12:53] START E27_P4_xgb/seed_7 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:54] DONE  E27_P4_xgb/seed_7 PR-AUC=0.1434 secs=0.4
+[2026-11-30T00:12:54] START E27_P4_xgb/seed_8 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:54] DONE  E27_P4_xgb/seed_8 PR-AUC=0.1448 secs=0.4
+[2026-11-30T00:12:54] START E27_P4_xgb/seed_9 model=xgb view=LOCAL protocol=P4
+[2026-11-30T00:12:55] DONE  E27_P4_xgb/seed_9 PR-AUC=0.1447 secs=0.4
+[2026-11-30T00:12:55] START E27_P2b_sage/seed_0 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:04] DONE  E27_P2b_sage/seed_0 PR-AUC=0.5183 secs=8.9
+[2026-11-30T00:13:04] START E27_P2b_sage/seed_1 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:12] DONE  E27_P2b_sage/seed_1 PR-AUC=0.5448 secs=8.3
+[2026-11-30T00:13:12] START E27_P2b_sage/seed_2 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:18] DONE  E27_P2b_sage/seed_2 PR-AUC=0.5031 secs=5.3
+[2026-11-30T00:13:18] START E27_P2b_sage/seed_3 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:26] DONE  E27_P2b_sage/seed_3 PR-AUC=0.4754 secs=8.3
+[2026-11-30T00:13:26] START E27_P2b_sage/seed_4 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:35] DONE  E27_P2b_sage/seed_4 PR-AUC=0.4417 secs=9.3
+[2026-11-30T00:13:35] START E27_P2b_sage/seed_5 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:45] DONE  E27_P2b_sage/seed_5 PR-AUC=0.5190 secs=9.3
+[2026-11-30T00:13:45] START E27_P2b_sage/seed_6 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:13:54] DONE  E27_P2b_sage/seed_6 PR-AUC=0.4933 secs=9.2
+[2026-11-30T00:13:54] START E27_P2b_sage/seed_7 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:14:03] DONE  E27_P2b_sage/seed_7 PR-AUC=0.5028 secs=9.1
+[2026-11-30T00:14:03] START E27_P2b_sage/seed_8 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:14:10] DONE  E27_P2b_sage/seed_8 PR-AUC=0.5327 secs=6.6
+[2026-11-30T00:14:10] START E27_P2b_sage/seed_9 model=sage view=LOCAL protocol=P2b
+[2026-11-30T00:14:19] DONE  E27_P2b_sage/seed_9 PR-AUC=0.4863 secs=9.2
+[2026-11-30T00:14:19] START E27_P2b_xgb/seed_0 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:19] DONE  E27_P2b_xgb/seed_0 PR-AUC=0.3518 secs=0.4
+[2026-11-30T00:14:19] START E27_P2b_xgb/seed_1 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:20] DONE  E27_P2b_xgb/seed_1 PR-AUC=0.3624 secs=0.4
+[2026-11-30T00:14:20] START E27_P2b_xgb/seed_2 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:20] DONE  E27_P2b_xgb/seed_2 PR-AUC=0.3763 secs=0.4
+[2026-11-30T00:14:20] START E27_P2b_xgb/seed_3 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:21] DONE  E27_P2b_xgb/seed_3 PR-AUC=0.3749 secs=0.4
+[2026-11-30T00:14:21] START E27_P2b_xgb/seed_4 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:21] DONE  E27_P2b_xgb/seed_4 PR-AUC=0.3330 secs=0.4
+[2026-11-30T00:14:21] START E27_P2b_xgb/seed_5 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:22] DONE  E27_P2b_xgb/seed_5 PR-AUC=0.3353 secs=0.4
+[2026-11-30T00:14:22] START E27_P2b_xgb/seed_6 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:22] DONE  E27_P2b_xgb/seed_6 PR-AUC=0.3516 secs=0.3
+[2026-11-30T00:14:22] START E27_P2b_xgb/seed_7 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:22] DONE  E27_P2b_xgb/seed_7 PR-AUC=0.3449 secs=0.3
+[2026-11-30T00:14:22] START E27_P2b_xgb/seed_8 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:23] DONE  E27_P2b_xgb/seed_8 PR-AUC=0.3426 secs=0.4
+[2026-11-30T00:14:23] START E27_P2b_xgb/seed_9 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T00:14:23] DONE  E27_P2b_xgb/seed_9 PR-AUC=0.3466 secs=0.4
+[2026-11-30T00:14:23] START E27_P5_sage/seed_0 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:27] DONE  E27_P5_sage/seed_0 PR-AUC=0.1670 secs=3.6
+[2026-11-30T00:14:27] START E27_P5_sage/seed_1 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:30] DONE  E27_P5_sage/seed_1 PR-AUC=0.1926 secs=2.8
+[2026-11-30T00:14:30] START E27_P5_sage/seed_2 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:35] DONE  E27_P5_sage/seed_2 PR-AUC=0.1756 secs=4.8
+[2026-11-30T00:14:35] START E27_P5_sage/seed_3 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:39] DONE  E27_P5_sage/seed_3 PR-AUC=0.1763 secs=4.2
+[2026-11-30T00:14:39] START E27_P5_sage/seed_4 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:43] DONE  E27_P5_sage/seed_4 PR-AUC=0.1690 secs=4.3
+[2026-11-30T00:14:43] START E27_P5_sage/seed_5 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:47] DONE  E27_P5_sage/seed_5 PR-AUC=0.1839 secs=3.5
+[2026-11-30T00:14:47] START E27_P5_sage/seed_6 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:51] DONE  E27_P5_sage/seed_6 PR-AUC=0.1735 secs=3.7
+[2026-11-30T00:14:51] START E27_P5_sage/seed_7 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:14:55] DONE  E27_P5_sage/seed_7 PR-AUC=0.1859 secs=4.6
+[2026-11-30T00:14:55] START E27_P5_sage/seed_8 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:15:00] DONE  E27_P5_sage/seed_8 PR-AUC=0.1614 secs=4.6
+[2026-11-30T00:15:00] START E27_P5_sage/seed_9 model=sage view=LOCAL protocol=P5
+[2026-11-30T00:15:05] DONE  E27_P5_sage/seed_9 PR-AUC=0.1995 secs=4.6
+[2026-11-30T00:15:05] START E27_P5_xgb/seed_0 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:05] DONE  E27_P5_xgb/seed_0 PR-AUC=0.1455 secs=0.4
+[2026-11-30T00:15:05] START E27_P5_xgb/seed_1 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:05] DONE  E27_P5_xgb/seed_1 PR-AUC=0.1431 secs=0.3
+[2026-11-30T00:15:05] START E27_P5_xgb/seed_2 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:06] DONE  E27_P5_xgb/seed_2 PR-AUC=0.1421 secs=0.4
+[2026-11-30T00:15:06] START E27_P5_xgb/seed_3 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:06] DONE  E27_P5_xgb/seed_3 PR-AUC=0.1438 secs=0.4
+[2026-11-30T00:15:06] START E27_P5_xgb/seed_4 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:07] DONE  E27_P5_xgb/seed_4 PR-AUC=0.1433 secs=0.4
+[2026-11-30T00:15:07] START E27_P5_xgb/seed_5 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:07] DONE  E27_P5_xgb/seed_5 PR-AUC=0.1437 secs=0.4
+[2026-11-30T00:15:07] START E27_P5_xgb/seed_6 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:07] DONE  E27_P5_xgb/seed_6 PR-AUC=0.1452 secs=0.4
+[2026-11-30T00:15:07] START E27_P5_xgb/seed_7 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:08] DONE  E27_P5_xgb/seed_7 PR-AUC=0.1434 secs=0.4
+[2026-11-30T00:15:08] START E27_P5_xgb/seed_8 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:08] DONE  E27_P5_xgb/seed_8 PR-AUC=0.1448 secs=0.4
+[2026-11-30T00:15:08] START E27_P5_xgb/seed_9 model=xgb view=LOCAL protocol=P5
+[2026-11-30T00:15:09] DONE  E27_P5_xgb/seed_9 PR-AUC=0.1447 secs=0.4
+[2026-11-30T00:15:10] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_amlsim\summary.csv
+[2026-11-30T00:15:10] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_amlsim\analysis_feature_provenance.csv
+[2026-11-30T00:15:10] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_amlsim\analysis_resources.csv
+[2026-11-30T00:15:10] FINISHED

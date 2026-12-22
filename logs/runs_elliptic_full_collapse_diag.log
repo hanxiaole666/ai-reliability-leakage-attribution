@@ -1,0 +1,57 @@
+raw                    mlp  seed=0 PR-AUC=0.5975
+raw                    sage seed=0 PR-AUC=0.1730
+standardized           mlp  seed=0 PR-AUC=0.3176
+standardized           sage seed=0 PR-AUC=0.3763
+winsor_standardized    mlp  seed=0 PR-AUC=0.4612
+winsor_standardized    sage seed=0 PR-AUC=0.5301
+aggregate_shuffled     mlp  seed=0 PR-AUC=0.2049
+aggregate_shuffled     sage seed=0 PR-AUC=0.3327
+aggregate_zeroed       mlp  seed=0 PR-AUC=0.2452
+aggregate_zeroed       sage seed=0 PR-AUC=0.3866
+local_zeroed           mlp  seed=0 PR-AUC=0.2942
+local_zeroed           sage seed=0 PR-AUC=0.5014
+raw                    mlp  seed=1 PR-AUC=0.5985
+raw                    sage seed=1 PR-AUC=0.1928
+standardized           mlp  seed=1 PR-AUC=0.3157
+standardized           sage seed=1 PR-AUC=0.3680
+winsor_standardized    mlp  seed=1 PR-AUC=0.4806
+winsor_standardized    sage seed=1 PR-AUC=0.5745
+aggregate_shuffled     mlp  seed=1 PR-AUC=0.2403
+aggregate_shuffled     sage seed=1 PR-AUC=0.4428
+aggregate_zeroed       mlp  seed=1 PR-AUC=0.3476
+aggregate_zeroed       sage seed=1 PR-AUC=0.4502
+local_zeroed           mlp  seed=1 PR-AUC=0.3716
+local_zeroed           sage seed=1 PR-AUC=0.3539
+raw                    mlp  seed=2 PR-AUC=0.5742
+raw                    sage seed=2 PR-AUC=0.1803
+standardized           mlp  seed=2 PR-AUC=0.3114
+standardized           sage seed=2 PR-AUC=0.3291
+winsor_standardized    mlp  seed=2 PR-AUC=0.4788
+winsor_standardized    sage seed=2 PR-AUC=0.5131
+aggregate_shuffled     mlp  seed=2 PR-AUC=0.2840
+aggregate_shuffled     sage seed=2 PR-AUC=0.4654
+aggregate_zeroed       mlp  seed=2 PR-AUC=0.6128
+aggregate_zeroed       sage seed=2 PR-AUC=0.4788
+local_zeroed           mlp  seed=2 PR-AUC=0.4230
+local_zeroed           sage seed=2 PR-AUC=0.4033
+
+FEATURE STATS
+     block  columns  mean_std  median_std  p95_std   max_std  p95_abs     max_abs  near_constant_frac  exact_duplicate_columns
+    local       93    1.0000         1.0   1.0000    1.0000   1.4703    289.2044                 0.0                        0
+aggregate       89   48.6893         1.0 156.3441 2795.9702   3.6376 445268.0000                 0.0                        1
+
+SUMMARY
+                              mean     std
+transform           model                
+aggregate_shuffled  mlp    0.2431  0.0396
+                    sage   0.4136  0.0710
+aggregate_zeroed    mlp    0.4019  0.1897
+                    sage   0.4385  0.0472
+local_zeroed        mlp    0.3630  0.0648
+                    sage   0.4195  0.0750
+raw                 mlp    0.5901  0.0138
+                    sage   0.1821  0.0100
+standardized        mlp    0.3149  0.0032
+                    sage   0.3578  0.0252
+winsor_standardized mlp    0.4735  0.0107
+                    sage   0.5393  0.0317

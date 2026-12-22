@@ -1,0 +1,3 @@
+[2026-11-28T01:35:52] LAUNCH suite=E0 mode=ellipticpp seeds=[0, 1, 2, 3, 4, 5, 6] force=False
+[2026-11-28T01:35:52] DATA_RESOLVED=ellipticpp
+[2026-11-28T01:36:02] E0 audit written; no training executed

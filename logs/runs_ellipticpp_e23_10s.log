@@ -1,0 +1,67 @@
+[2026-11-29T22:04:20] LAUNCH suite=E23 mode=ellipticpp seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=False
+[2026-11-29T22:04:20] DATA_RESOLVED=ellipticpp
+[2026-11-29T22:04:33] SUITE E23: 30 cells
+[2026-11-29T22:04:33] START E23_local_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:05:07] DONE  E23_local_sage/seed_0 PR-AUC=0.5959 secs=30.8
+[2026-11-29T22:05:07] START E23_local_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:05:47] DONE  E23_local_sage/seed_1 PR-AUC=0.6461 secs=39.0
+[2026-11-29T22:05:47] START E23_local_sage/seed_2 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:06:29] DONE  E23_local_sage/seed_2 PR-AUC=0.5481 secs=41.7
+[2026-11-29T22:06:29] START E23_local_sage/seed_3 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:07:08] DONE  E23_local_sage/seed_3 PR-AUC=0.5702 secs=38.6
+[2026-11-29T22:07:08] START E23_local_sage/seed_4 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:07:50] DONE  E23_local_sage/seed_4 PR-AUC=0.5591 secs=42.0
+[2026-11-29T22:07:50] START E23_local_sage/seed_5 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:08:27] DONE  E23_local_sage/seed_5 PR-AUC=0.6388 secs=37.1
+[2026-11-29T22:08:27] START E23_local_sage/seed_6 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:09:01] DONE  E23_local_sage/seed_6 PR-AUC=0.5537 secs=33.4
+[2026-11-29T22:09:01] START E23_local_sage/seed_7 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:09:43] DONE  E23_local_sage/seed_7 PR-AUC=0.5673 secs=41.8
+[2026-11-29T22:09:43] START E23_local_sage/seed_8 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:10:25] DONE  E23_local_sage/seed_8 PR-AUC=0.6039 secs=41.3
+[2026-11-29T22:10:25] START E23_local_sage/seed_9 model=sage view=LOCAL protocol=P4
+[2026-11-29T22:11:06] DONE  E23_local_sage/seed_9 PR-AUC=0.5376 secs=40.4
+[2026-11-29T22:11:06] START E23_full_sage/seed_0 model=sage view=FULL protocol=P4
+[2026-11-29T22:11:48] DONE  E23_full_sage/seed_0 PR-AUC=0.1726 secs=41.7
+[2026-11-29T22:11:48] START E23_full_sage/seed_1 model=sage view=FULL protocol=P4
+[2026-11-29T22:12:29] DONE  E23_full_sage/seed_1 PR-AUC=0.1955 secs=41.0
+[2026-11-29T22:12:29] START E23_full_sage/seed_2 model=sage view=FULL protocol=P4
+[2026-11-29T22:12:55] DONE  E23_full_sage/seed_2 PR-AUC=0.2134 secs=25.4
+[2026-11-29T22:12:55] START E23_full_sage/seed_3 model=sage view=FULL protocol=P4
+[2026-11-29T22:13:21] DONE  E23_full_sage/seed_3 PR-AUC=0.3172 secs=26.0
+[2026-11-29T22:13:21] START E23_full_sage/seed_4 model=sage view=FULL protocol=P4
+[2026-11-29T22:13:56] DONE  E23_full_sage/seed_4 PR-AUC=0.2071 secs=34.2
+[2026-11-29T22:13:56] START E23_full_sage/seed_5 model=sage view=FULL protocol=P4
+[2026-11-29T22:14:37] DONE  E23_full_sage/seed_5 PR-AUC=0.5132 secs=41.4
+[2026-11-29T22:14:37] START E23_full_sage/seed_6 model=sage view=FULL protocol=P4
+[2026-11-29T22:15:19] DONE  E23_full_sage/seed_6 PR-AUC=0.4819 secs=41.2
+[2026-11-29T22:15:19] START E23_full_sage/seed_7 model=sage view=FULL protocol=P4
+[2026-11-29T22:16:00] DONE  E23_full_sage/seed_7 PR-AUC=0.1973 secs=41.3
+[2026-11-29T22:16:00] START E23_full_sage/seed_8 model=sage view=FULL protocol=P4
+[2026-11-29T22:16:43] DONE  E23_full_sage/seed_8 PR-AUC=0.1765 secs=41.8
+[2026-11-29T22:16:43] START E23_full_sage/seed_9 model=sage view=FULL protocol=P4
+[2026-11-29T22:17:09] DONE  E23_full_sage/seed_9 PR-AUC=0.2329 secs=25.9
+[2026-11-29T22:17:09] START E23_full_mlp/seed_0 model=mlp view=FULL protocol=P4
+[2026-11-29T22:17:33] DONE  E23_full_mlp/seed_0 PR-AUC=0.5975 secs=24.0
+[2026-11-29T22:17:33] START E23_full_mlp/seed_1 model=mlp view=FULL protocol=P4
+[2026-11-29T22:17:52] DONE  E23_full_mlp/seed_1 PR-AUC=0.5985 secs=18.3
+[2026-11-29T22:17:52] START E23_full_mlp/seed_2 model=mlp view=FULL protocol=P4
+[2026-11-29T22:18:15] DONE  E23_full_mlp/seed_2 PR-AUC=0.5742 secs=22.6
+[2026-11-29T22:18:15] START E23_full_mlp/seed_3 model=mlp view=FULL protocol=P4
+[2026-11-29T22:18:39] DONE  E23_full_mlp/seed_3 PR-AUC=0.5675 secs=24.4
+[2026-11-29T22:18:39] START E23_full_mlp/seed_4 model=mlp view=FULL protocol=P4
+[2026-11-29T22:18:59] DONE  E23_full_mlp/seed_4 PR-AUC=0.5758 secs=19.6
+[2026-11-29T22:18:59] START E23_full_mlp/seed_5 model=mlp view=FULL protocol=P4
+[2026-11-29T22:19:19] DONE  E23_full_mlp/seed_5 PR-AUC=0.5398 secs=19.5
+[2026-11-29T22:19:19] START E23_full_mlp/seed_6 model=mlp view=FULL protocol=P4
+[2026-11-29T22:19:39] DONE  E23_full_mlp/seed_6 PR-AUC=0.6229 secs=19.8
+[2026-11-29T22:19:39] START E23_full_mlp/seed_7 model=mlp view=FULL protocol=P4
+[2026-11-29T22:19:59] DONE  E23_full_mlp/seed_7 PR-AUC=0.5590 secs=19.4
+[2026-11-29T22:19:59] START E23_full_mlp/seed_8 model=mlp view=FULL protocol=P4
+[2026-11-29T22:20:19] DONE  E23_full_mlp/seed_8 PR-AUC=0.5970 secs=20.4
+[2026-11-29T22:20:19] START E23_full_mlp/seed_9 model=mlp view=FULL protocol=P4
+[2026-11-29T22:20:35] DONE  E23_full_mlp/seed_9 PR-AUC=0.6215 secs=15.2
+[2026-11-29T22:20:36] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\summary.csv
+[2026-11-29T22:20:52] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\analysis_feature_provenance.csv
+[2026-11-29T22:20:53] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\analysis_resources.csv
+[2026-11-29T22:20:53] FINISHED

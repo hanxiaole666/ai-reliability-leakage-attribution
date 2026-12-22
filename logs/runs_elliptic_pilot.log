@@ -1,0 +1,24 @@
+[2026-11-27T22:36:59] LAUNCH suite=E1 mode=elliptic seeds=[0] force=False
+[2026-11-27T22:36:59] DATA_RESOLVED=elliptic
+[2026-11-27T22:37:09] SUITE E1: 8 cells
+[2026-11-27T22:37:09] START E1_P1_sage/seed_0 model=sage view=FULL protocol=P1
+[2026-11-27T22:38:06] DONE  E1_P1_sage/seed_0 PR-AUC=0.9057 secs=54.5
+[2026-11-27T22:38:06] START E1_P1_xgb/seed_0 model=xgb view=FULL protocol=P1
+[2026-11-27T22:38:11] DONE  E1_P1_xgb/seed_0 PR-AUC=0.9857 secs=4.6
+[2026-11-27T22:38:11] START E1_P2_sage/seed_0 model=sage view=FULL protocol=P2
+[2026-11-27T22:38:51] DONE  E1_P2_sage/seed_0 PR-AUC=0.5999 secs=40.0
+[2026-11-27T22:38:51] START E1_P2_xgb/seed_0 model=xgb view=FULL protocol=P2
+[2026-11-27T22:38:56] DONE  E1_P2_xgb/seed_0 PR-AUC=0.7227 secs=4.5
+[2026-11-27T22:38:56] START E1_P3_sage/seed_0 model=sage view=FULL protocol=P3
+[2026-11-27T22:39:08] DONE  E1_P3_sage/seed_0 PR-AUC=0.5763 secs=11.9
+[2026-11-27T22:39:08] START E1_P3_xgb/seed_0 model=xgb view=FULL protocol=P3
+[2026-11-27T22:39:13] DONE  E1_P3_xgb/seed_0 PR-AUC=0.7227 secs=4.3
+[2026-11-27T22:39:13] START E1_P4_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-27T22:39:24] DONE  E1_P4_sage/seed_0 PR-AUC=0.5959 secs=11.6
+[2026-11-27T22:39:24] START E1_P4_xgb/seed_0 model=xgb view=LOCAL protocol=P4
+[2026-11-27T22:39:27] DONE  E1_P4_xgb/seed_0 PR-AUC=0.6908 secs=2.7
+[2026-11-27T22:39:28] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-27T22:39:32] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-27T22:39:37] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-27T22:39:37] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-27T22:39:37] FINISHED

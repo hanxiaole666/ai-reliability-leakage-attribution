@@ -1,0 +1,6 @@
+[2026-11-27T22:49:34] LAUNCH suite=E6 mode=elliptic seeds=[0] force=False
+[2026-11-27T22:49:34] DATA_RESOLVED=elliptic
+[2026-11-27T22:49:53] SUITE E6: 0 cells
+[2026-11-27T22:49:53] SUMMARY=
+[2026-11-27T22:50:03] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_e6\analysis_feature_provenance.csv
+[2026-11-27T22:50:03] FINISHED

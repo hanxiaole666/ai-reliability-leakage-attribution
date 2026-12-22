@@ -1,0 +1,23 @@
+[2026-11-28T01:36:34] LAUNCH suite=E14 mode=ellipticpp seeds=[0, 1] force=False
+[2026-11-28T01:36:34] DATA_RESOLVED=ellipticpp
+[2026-11-28T01:36:44] SUITE E14: 8 cells
+[2026-11-28T01:36:45] START E14_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T01:36:50] DONE  E14_xgb/seed_0 PR-AUC=0.7305 secs=4.8
+[2026-11-28T01:36:50] START E14_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-28T01:36:54] DONE  E14_xgb/seed_1 PR-AUC=0.7212 secs=4.1
+[2026-11-28T01:36:54] START E14_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T01:37:21] DONE  E14_sage/seed_0 PR-AUC=0.5959 secs=24.7
+[2026-11-28T01:37:21] START E14_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T01:37:57] DONE  E14_sage/seed_1 PR-AUC=0.6461 secs=35.6
+[2026-11-28T01:37:57] START E14_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-28T01:38:29] DONE  E14_racsage/seed_0 PR-AUC=0.6226 secs=31.8
+[2026-11-28T01:38:29] START E14_racsage/seed_1 model=racsage view=LOCAL protocol=P4
+[2026-11-28T01:39:06] DONE  E14_racsage/seed_1 PR-AUC=0.5807 secs=36.8
+[2026-11-28T01:39:06] START E14_mlp/seed_0 model=mlp view=LOCAL protocol=P4
+[2026-11-28T01:39:26] DONE  E14_mlp/seed_0 PR-AUC=0.2965 secs=19.7
+[2026-11-28T01:39:26] START E14_mlp/seed_1 model=mlp view=LOCAL protocol=P4
+[2026-11-28T01:39:43] DONE  E14_mlp/seed_1 PR-AUC=0.3483 secs=16.1
+[2026-11-28T01:39:43] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\summary.csv
+[2026-11-28T01:39:48] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\analysis_feature_provenance.csv
+[2026-11-28T01:39:48] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\analysis_resources.csv
+[2026-11-28T01:39:48] FINISHED

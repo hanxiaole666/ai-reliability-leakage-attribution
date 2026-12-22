@@ -1,0 +1,58 @@
+[2026-11-29T19:35:45] LAUNCH suite=E19 mode=elliptic seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=False
+[2026-11-29T19:35:45] DATA_RESOLVED=elliptic
+[2026-11-29T19:35:54] SUITE E19: 40 cells
+[2026-11-29T19:35:54] START E19_P4_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:36:23] DONE  E19_P4_sage/seed_0 PR-AUC=0.5959 secs=26.0
+[2026-11-29T19:36:23] START E19_P4_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:36:55] DONE  E19_P4_sage/seed_1 PR-AUC=0.6461 secs=31.0
+[2026-11-29T19:36:55] START E19_P4_sage/seed_2 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:37:26] DONE  E19_P4_sage/seed_2 PR-AUC=0.5481 secs=30.7
+[2026-11-29T19:37:26] START E19_P4_sage/seed_3 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:37:53] DONE  E19_P4_sage/seed_3 PR-AUC=0.5702 secs=27.3
+[2026-11-29T19:37:53] START E19_P4_sage/seed_4 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:38:25] DONE  E19_P4_sage/seed_4 PR-AUC=0.5591 secs=31.1
+[2026-11-29T19:38:25] START E19_P4_sage/seed_5 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:38:53] DONE  E19_P4_sage/seed_5 PR-AUC=0.6388 secs=28.1
+[2026-11-29T19:38:53] START E19_P4_sage/seed_6 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:39:18] DONE  E19_P4_sage/seed_6 PR-AUC=0.5537 secs=25.2
+[2026-11-29T19:39:18] START E19_P4_sage/seed_7 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:39:50] DONE  E19_P4_sage/seed_7 PR-AUC=0.5673 secs=31.1
+[2026-11-29T19:39:50] START E19_P4_sage/seed_8 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:40:23] DONE  E19_P4_sage/seed_8 PR-AUC=0.6039 secs=33.3
+[2026-11-29T19:40:23] START E19_P4_sage/seed_9 model=sage view=LOCAL protocol=P4
+[2026-11-29T19:40:56] DONE  E19_P4_sage/seed_9 PR-AUC=0.5376 secs=32.5
+[2026-11-29T19:40:56] START E19_P4_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:00] DONE  E19_P4_xgb/seed_0 PR-AUC=0.7227 secs=3.8
+[2026-11-29T19:41:00] START E19_P4_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:04] DONE  E19_P4_xgb/seed_1 PR-AUC=0.7277 secs=3.8
+[2026-11-29T19:41:04] START E19_P4_xgb/seed_2 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:08] DONE  E19_P4_xgb/seed_2 PR-AUC=0.7227 secs=3.9
+[2026-11-29T19:41:08] START E19_P4_xgb/seed_3 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:12] DONE  E19_P4_xgb/seed_3 PR-AUC=0.7269 secs=4.1
+[2026-11-29T19:41:12] START E19_P4_xgb/seed_4 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:17] DONE  E19_P4_xgb/seed_4 PR-AUC=0.7222 secs=3.9
+[2026-11-29T19:41:17] START E19_P4_xgb/seed_5 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:21] DONE  E19_P4_xgb/seed_5 PR-AUC=0.7281 secs=3.9
+[2026-11-29T19:41:21] START E19_P4_xgb/seed_6 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:25] DONE  E19_P4_xgb/seed_6 PR-AUC=0.7211 secs=3.8
+[2026-11-29T19:41:25] START E19_P4_xgb/seed_7 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:29] DONE  E19_P4_xgb/seed_7 PR-AUC=0.7278 secs=4.0
+[2026-11-29T19:41:29] START E19_P4_xgb/seed_8 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:33] DONE  E19_P4_xgb/seed_8 PR-AUC=0.7253 secs=3.7
+[2026-11-29T19:41:33] START E19_P4_xgb/seed_9 model=xgb view=FULL protocol=P4
+[2026-11-29T19:41:37] DONE  E19_P4_xgb/seed_9 PR-AUC=0.7236 secs=3.9
+[2026-11-29T19:41:37] START E19_P5_sage/seed_0 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:42:05] DONE  E19_P5_sage/seed_0 PR-AUC=0.4995 secs=28.2
+[2026-11-29T19:42:05] START E19_P5_sage/seed_1 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:42:34] DONE  E19_P5_sage/seed_1 PR-AUC=0.6304 secs=28.4
+[2026-11-29T19:42:34] START E19_P5_sage/seed_2 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:43:03] DONE  E19_P5_sage/seed_2 PR-AUC=0.5490 secs=28.2
+[2026-11-29T19:43:03] START E19_P5_sage/seed_3 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:43:31] DONE  E19_P5_sage/seed_3 PR-AUC=0.6535 secs=28.3
+[2026-11-29T19:43:31] START E19_P5_sage/seed_4 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:43:59] DONE  E19_P5_sage/seed_4 PR-AUC=0.4788 secs=28.2
+[2026-11-29T19:43:59] START E19_P5_sage/seed_5 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:44:28] DONE  E19_P5_sage/seed_5 PR-AUC=0.5777 secs=28.2
+[2026-11-29T19:44:28] START E19_P5_sage/seed_6 model=sage view=LOCAL protocol=P5
+[2026-11-29T19:44:56] DONE  E19_P5_sage/seed_6 PR-AUC=0.5750 secs=27.9
+[2026-11-29T19:44:56] START E19_P5_sage/seed_7 model=sage view=LOCAL protocol=P5

@@ -1,0 +1,92 @@
+[2026-11-30T13:19:34] LAUNCH suite=E32 mode=elliptic seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=False
+[2026-11-30T13:19:34] DATA_RESOLVED=elliptic
+[2026-11-30T13:19:44] SUITE E32: 40 cells
+[2026-11-30T13:19:44] START E32_P4_local_xgb/seed_0 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:19:47] DONE  E32_P4_local_xgb/seed_0 PR-AUC=0.6908 secs=2.8
+[2026-11-30T13:19:47] START E32_P4_local_xgb/seed_1 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:19:50] DONE  E32_P4_local_xgb/seed_1 PR-AUC=0.6999 secs=2.5
+[2026-11-30T13:19:50] START E32_P4_local_xgb/seed_2 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:19:53] DONE  E32_P4_local_xgb/seed_2 PR-AUC=0.6939 secs=2.6
+[2026-11-30T13:19:53] START E32_P4_local_xgb/seed_3 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:19:56] DONE  E32_P4_local_xgb/seed_3 PR-AUC=0.6903 secs=2.8
+[2026-11-30T13:19:56] START E32_P4_local_xgb/seed_4 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:19:59] DONE  E32_P4_local_xgb/seed_4 PR-AUC=0.6931 secs=2.7
+[2026-11-30T13:19:59] START E32_P4_local_xgb/seed_5 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:20:02] DONE  E32_P4_local_xgb/seed_5 PR-AUC=0.6871 secs=2.8
+[2026-11-30T13:20:02] START E32_P4_local_xgb/seed_6 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:20:05] DONE  E32_P4_local_xgb/seed_6 PR-AUC=0.6963 secs=2.7
+[2026-11-30T13:20:05] START E32_P4_local_xgb/seed_7 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:20:07] DONE  E32_P4_local_xgb/seed_7 PR-AUC=0.6927 secs=2.5
+[2026-11-30T13:20:07] START E32_P4_local_xgb/seed_8 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:20:10] DONE  E32_P4_local_xgb/seed_8 PR-AUC=0.6893 secs=2.6
+[2026-11-30T13:20:10] START E32_P4_local_xgb/seed_9 model=xgb view=LOCAL protocol=P4
+[2026-11-30T13:20:13] DONE  E32_P4_local_xgb/seed_9 PR-AUC=0.6891 secs=2.8
+[2026-11-30T13:20:13] START E32_P2b_local_xgb/seed_0 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:17] DONE  E32_P2b_local_xgb/seed_0 PR-AUC=0.9731 secs=3.0
+[2026-11-30T13:20:17] START E32_P2b_local_xgb/seed_1 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:20] DONE  E32_P2b_local_xgb/seed_1 PR-AUC=0.9764 secs=2.7
+[2026-11-30T13:20:20] START E32_P2b_local_xgb/seed_2 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:22] DONE  E32_P2b_local_xgb/seed_2 PR-AUC=0.9794 secs=2.6
+[2026-11-30T13:20:22] START E32_P2b_local_xgb/seed_3 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:26] DONE  E32_P2b_local_xgb/seed_3 PR-AUC=0.9763 secs=2.9
+[2026-11-30T13:20:26] START E32_P2b_local_xgb/seed_4 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:28] DONE  E32_P2b_local_xgb/seed_4 PR-AUC=0.9747 secs=2.6
+[2026-11-30T13:20:28] START E32_P2b_local_xgb/seed_5 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:31] DONE  E32_P2b_local_xgb/seed_5 PR-AUC=0.9774 secs=2.8
+[2026-11-30T13:20:31] START E32_P2b_local_xgb/seed_6 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:35] DONE  E32_P2b_local_xgb/seed_6 PR-AUC=0.9738 secs=2.9
+[2026-11-30T13:20:35] START E32_P2b_local_xgb/seed_7 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:38] DONE  E32_P2b_local_xgb/seed_7 PR-AUC=0.9764 secs=2.7
+[2026-11-30T13:20:38] START E32_P2b_local_xgb/seed_8 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:41] DONE  E32_P2b_local_xgb/seed_8 PR-AUC=0.9769 secs=2.8
+[2026-11-30T13:20:41] START E32_P2b_local_xgb/seed_9 model=xgb view=LOCAL protocol=P2b
+[2026-11-30T13:20:43] DONE  E32_P2b_local_xgb/seed_9 PR-AUC=0.9813 secs=2.6
+[2026-11-30T13:20:43] START E32_P4_local_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:21:16] DONE  E32_P4_local_sage/seed_0 PR-AUC=0.5959 secs=29.6
+[2026-11-30T13:21:16] START E32_P4_local_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:21:50] DONE  E32_P4_local_sage/seed_1 PR-AUC=0.6461 secs=33.4
+[2026-11-30T13:21:50] START E32_P4_local_sage/seed_2 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:22:25] DONE  E32_P4_local_sage/seed_2 PR-AUC=0.5481 secs=35.2
+[2026-11-30T13:22:25] START E32_P4_local_sage/seed_3 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:22:55] DONE  E32_P4_local_sage/seed_3 PR-AUC=0.5702 secs=29.3
+[2026-11-30T13:22:55] START E32_P4_local_sage/seed_4 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:23:27] DONE  E32_P4_local_sage/seed_4 PR-AUC=0.5591 secs=31.8
+[2026-11-30T13:23:27] START E32_P4_local_sage/seed_5 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:23:58] DONE  E32_P4_local_sage/seed_5 PR-AUC=0.6388 secs=30.5
+[2026-11-30T13:23:58] START E32_P4_local_sage/seed_6 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:24:25] DONE  E32_P4_local_sage/seed_6 PR-AUC=0.5537 secs=26.8
+[2026-11-30T13:24:25] START E32_P4_local_sage/seed_7 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:24:58] DONE  E32_P4_local_sage/seed_7 PR-AUC=0.5673 secs=33.4
+[2026-11-30T13:24:58] START E32_P4_local_sage/seed_8 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:25:27] DONE  E32_P4_local_sage/seed_8 PR-AUC=0.6039 secs=29.0
+[2026-11-30T13:25:27] START E32_P4_local_sage/seed_9 model=sage view=LOCAL protocol=P4
+[2026-11-30T13:25:57] DONE  E32_P4_local_sage/seed_9 PR-AUC=0.5376 secs=29.5
+[2026-11-30T13:25:57] START E32_P2b_local_sage/seed_0 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:26:31] DONE  E32_P2b_local_sage/seed_0 PR-AUC=0.8709 secs=33.2
+[2026-11-30T13:26:31] START E32_P2b_local_sage/seed_1 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:27:05] DONE  E32_P2b_local_sage/seed_1 PR-AUC=0.8665 secs=34.0
+[2026-11-30T13:27:05] START E32_P2b_local_sage/seed_2 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:27:38] DONE  E32_P2b_local_sage/seed_2 PR-AUC=0.8770 secs=33.2
+[2026-11-30T13:27:38] START E32_P2b_local_sage/seed_3 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:28:12] DONE  E32_P2b_local_sage/seed_3 PR-AUC=0.8816 secs=33.0
+[2026-11-30T13:28:12] START E32_P2b_local_sage/seed_4 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:28:46] DONE  E32_P2b_local_sage/seed_4 PR-AUC=0.8717 secs=34.0
+[2026-11-30T13:28:46] START E32_P2b_local_sage/seed_5 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:29:18] DONE  E32_P2b_local_sage/seed_5 PR-AUC=0.8853 secs=32.1
+[2026-11-30T13:29:18] START E32_P2b_local_sage/seed_6 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:29:53] DONE  E32_P2b_local_sage/seed_6 PR-AUC=0.8808 secs=34.6
+[2026-11-30T13:29:53] START E32_P2b_local_sage/seed_7 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:30:26] DONE  E32_P2b_local_sage/seed_7 PR-AUC=0.8790 secs=33.0
+[2026-11-30T13:30:26] START E32_P2b_local_sage/seed_8 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:30:59] DONE  E32_P2b_local_sage/seed_8 PR-AUC=0.8880 secs=32.8
+[2026-11-30T13:30:59] START E32_P2b_local_sage/seed_9 model=sage view=LOCAL protocol=P2b
+[2026-11-30T13:31:34] DONE  E32_P2b_local_sage/seed_9 PR-AUC=0.8708 secs=34.5
+[2026-11-30T13:31:36] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-30T13:34:49] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-30T13:34:50] CALIBRATION_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_calibration.csv
+[2026-11-30T13:34:55] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-30T13:34:58] SIGNIFICANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_significance.csv
+[2026-11-30T13:34:59] REPRODUCIBILITY_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_reproducibility.csv
+[2026-11-30T13:34:59] COUNTERFACTUAL_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_counterfactual.csv
+[2026-11-30T13:34:59] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-30T13:34:59] FINISHED

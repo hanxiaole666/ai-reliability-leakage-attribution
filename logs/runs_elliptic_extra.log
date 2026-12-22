@@ -1,0 +1,256 @@
+[2026-11-28T00:15:15] LAUNCH suite=extra mode=elliptic seeds=[0, 1] force=False
+[2026-11-28T00:15:15] DATA_RESOLVED=elliptic
+[2026-11-28T00:15:25] SUITE E6: 0 cells
+[2026-11-28T00:15:25] SUITE E7: 44 cells
+[2026-11-28T00:15:25] START E7_nb5_L1/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:15:53] DONE  E7_nb5_L1/seed_0 PR-AUC=0.3566 secs=25.0
+[2026-11-28T00:15:53] START E7_nb5_L1/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:16:19] DONE  E7_nb5_L1/seed_1 PR-AUC=0.3830 secs=25.3
+[2026-11-28T00:16:19] START E7_nb5_L2/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:16:49] DONE  E7_nb5_L2/seed_0 PR-AUC=0.6203 secs=29.8
+[2026-11-28T00:16:49] START E7_nb5_L2/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:17:21] DONE  E7_nb5_L2/seed_1 PR-AUC=0.6594 secs=31.8
+[2026-11-28T00:17:21] START E7_nb5_L3/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:18:13] DONE  E7_nb5_L3/seed_0 PR-AUC=0.6390 secs=52.0
+[2026-11-28T00:18:13] START E7_nb5_L3/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:18:50] DONE  E7_nb5_L3/seed_1 PR-AUC=0.5552 secs=36.9
+[2026-11-28T00:18:50] START E7_nb10_L1/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:19:16] DONE  E7_nb10_L1/seed_0 PR-AUC=0.3451 secs=24.9
+[2026-11-28T00:19:16] START E7_nb10_L1/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:19:41] DONE  E7_nb10_L1/seed_1 PR-AUC=0.3578 secs=24.9
+[2026-11-28T00:19:41] START E7_nb10_L2/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:20:13] DONE  E7_nb10_L2/seed_0 PR-AUC=0.5959 secs=31.7
+[2026-11-28T00:20:13] START E7_nb10_L2/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:20:53] DONE  E7_nb10_L2/seed_1 PR-AUC=0.6461 secs=39.6
+[2026-11-28T00:20:53] START E7_nb10_L3/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:21:43] DONE  E7_nb10_L3/seed_0 PR-AUC=0.6143 secs=50.1
+[2026-11-28T00:21:43] START E7_nb10_L3/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:22:33] DONE  E7_nb10_L3/seed_1 PR-AUC=0.6540 secs=49.0
+[2026-11-28T00:22:33] START E7_nb20_L1/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:22:57] DONE  E7_nb20_L1/seed_0 PR-AUC=0.3464 secs=23.7
+[2026-11-28T00:22:57] START E7_nb20_L1/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:23:20] DONE  E7_nb20_L1/seed_1 PR-AUC=0.3685 secs=23.5
+[2026-11-28T00:23:20] START E7_nb20_L2/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:23:59] DONE  E7_nb20_L2/seed_0 PR-AUC=0.6653 secs=37.9
+[2026-11-28T00:23:59] START E7_nb20_L2/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:24:37] DONE  E7_nb20_L2/seed_1 PR-AUC=0.6629 secs=38.0
+[2026-11-28T00:24:37] START E7_nb20_L3/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:25:28] DONE  E7_nb20_L3/seed_0 PR-AUC=0.6277 secs=51.0
+[2026-11-28T00:25:28] START E7_nb20_L3/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:26:20] DONE  E7_nb20_L3/seed_1 PR-AUC=0.6323 secs=51.2
+[2026-11-28T00:26:20] START E7_nb-1_L1/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:26:45] DONE  E7_nb-1_L1/seed_0 PR-AUC=0.3461 secs=25.4
+[2026-11-28T00:26:45] START E7_nb-1_L1/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:27:10] DONE  E7_nb-1_L1/seed_1 PR-AUC=0.3774 secs=24.8
+[2026-11-28T00:27:10] START E7_nb-1_L2/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:27:51] DONE  E7_nb-1_L2/seed_0 PR-AUC=0.6098 secs=39.9
+[2026-11-28T00:27:51] START E7_nb-1_L2/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:28:31] DONE  E7_nb-1_L2/seed_1 PR-AUC=0.6281 secs=40.7
+[2026-11-28T00:28:31] START E7_nb-1_L3/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:29:16] DONE  E7_nb-1_L3/seed_0 PR-AUC=0.5935 secs=44.3
+[2026-11-28T00:29:16] START E7_nb-1_L3/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:30:05] DONE  E7_nb-1_L3/seed_1 PR-AUC=0.6190 secs=48.6
+[2026-11-28T00:30:05] START E7_h16/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:30:42] DONE  E7_h16/seed_0 PR-AUC=0.4908 secs=36.3
+[2026-11-28T00:30:42] START E7_h16/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:31:21] DONE  E7_h16/seed_1 PR-AUC=0.4752 secs=39.5
+[2026-11-28T00:31:21] START E7_h32/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:31:55] DONE  E7_h32/seed_0 PR-AUC=0.5959 secs=32.8
+[2026-11-28T00:31:55] START E7_h32/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:32:32] DONE  E7_h32/seed_1 PR-AUC=0.6461 secs=37.4
+[2026-11-28T00:32:32] START E7_h64/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:33:07] DONE  E7_h64/seed_0 PR-AUC=0.6492 secs=34.7
+[2026-11-28T00:33:07] START E7_h64/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:33:53] DONE  E7_h64/seed_1 PR-AUC=0.6522 secs=45.2
+[2026-11-28T00:33:53] START E7_h128/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:34:39] DONE  E7_h128/seed_0 PR-AUC=0.6532 secs=46.0
+[2026-11-28T00:34:39] START E7_h128/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:35:09] DONE  E7_h128/seed_1 PR-AUC=0.6479 secs=28.8
+[2026-11-28T00:35:09] START E7_aggr_mean/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:35:43] DONE  E7_aggr_mean/seed_0 PR-AUC=0.5959 secs=33.9
+[2026-11-28T00:35:43] START E7_aggr_mean/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:36:27] DONE  E7_aggr_mean/seed_1 PR-AUC=0.6461 secs=43.3
+[2026-11-28T00:36:27] START E7_rac_aggr_mean/seed_0 model=racsage view=FULL protocol=P4
+[2026-11-28T00:37:12] DONE  E7_rac_aggr_mean/seed_0 PR-AUC=0.4455 secs=44.6
+[2026-11-28T00:37:12] START E7_rac_aggr_mean/seed_1 model=racsage view=FULL protocol=P4
+[2026-11-28T00:38:12] DONE  E7_rac_aggr_mean/seed_1 PR-AUC=0.5286 secs=59.7
+[2026-11-28T00:38:12] START E7_aggr_max/seed_0 model=sage view=LOCAL protocol=P4
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+[2026-11-28T00:38:47] DONE  E7_aggr_max/seed_0 PR-AUC=0.5196 secs=34.7
+[2026-11-28T00:38:47] START E7_aggr_max/seed_1 model=sage view=LOCAL protocol=P4
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+[2026-11-28T00:39:22] DONE  E7_aggr_max/seed_1 PR-AUC=0.5734 secs=35.2
+[2026-11-28T00:39:22] START E7_rac_aggr_max/seed_0 model=racsage view=FULL protocol=P4
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+[2026-11-28T00:39:49] DONE  E7_rac_aggr_max/seed_0 PR-AUC=0.4759 secs=26.6
+[2026-11-28T00:39:49] START E7_rac_aggr_max/seed_1 model=racsage view=FULL protocol=P4
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+C:\Users\apple\anaconda3\Lib\site-packages\torch_geometric\utils\_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+[2026-11-28T00:40:27] DONE  E7_rac_aggr_max/seed_1 PR-AUC=0.5419 secs=37.2
+[2026-11-28T00:40:27] START E7_aggr_lstm/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:41:46] DONE  E7_aggr_lstm/seed_0 PR-AUC=0.6742 secs=65.3
+[2026-11-28T00:41:46] START E7_aggr_lstm/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:42:37] DONE  E7_aggr_lstm/seed_1 PR-AUC=0.6809 secs=50.7
+[2026-11-28T00:42:37] START E7_rac_aggr_lstm/seed_0 model=racsage view=FULL protocol=P4
+[2026-11-28T00:44:06] DONE  E7_rac_aggr_lstm/seed_0 PR-AUC=0.4811 secs=89.2
+[2026-11-28T00:44:06] START E7_rac_aggr_lstm/seed_1 model=racsage view=FULL protocol=P4
+[2026-11-28T00:45:53] DONE  E7_rac_aggr_lstm/seed_1 PR-AUC=0.3995 secs=106.2
+[2026-11-28T00:45:53] SUITE E8: 6 cells
+[2026-11-28T00:45:53] START E8_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T00:46:09] DONE  E8_xgb/seed_0 PR-AUC=0.7227 secs=15.1
+[2026-11-28T00:46:09] START E8_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-28T00:46:15] DONE  E8_xgb/seed_1 PR-AUC=0.7277 secs=5.5
+[2026-11-28T00:46:15] START E8_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:46:50] DONE  E8_sage/seed_0 PR-AUC=0.5959 secs=34.2
+[2026-11-28T00:46:50] START E8_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:47:28] DONE  E8_sage/seed_1 PR-AUC=0.6461 secs=37.7
+[2026-11-28T00:47:28] START E8_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-28T00:47:51] DONE  E8_racsage/seed_0 PR-AUC=0.5572 secs=23.3
+[2026-11-28T00:47:51] START E8_racsage/seed_1 model=racsage view=LOCAL protocol=P4
+[2026-11-28T00:48:30] DONE  E8_racsage/seed_1 PR-AUC=0.6327 secs=38.2
+[2026-11-28T00:48:30] SUITE E9: 0 cells
+[2026-11-28T00:48:30] SUITE E10: 12 cells
+[2026-11-28T00:48:30] START E10_repA_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T00:48:35] DONE  E10_repA_xgb/seed_0 PR-AUC=0.7227 secs=4.9
+[2026-11-28T00:48:35] START E10_repA_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-28T00:48:40] DONE  E10_repA_xgb/seed_1 PR-AUC=0.7277 secs=4.8
+[2026-11-28T00:48:40] START E10_repB_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T00:48:45] DONE  E10_repB_xgb/seed_0 PR-AUC=0.7227 secs=4.8
+[2026-11-28T00:48:45] START E10_repB_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-28T00:48:50] DONE  E10_repB_xgb/seed_1 PR-AUC=0.7277 secs=4.6
+[2026-11-28T00:48:50] START E10_repA_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:49:20] DONE  E10_repA_sage/seed_0 PR-AUC=0.5959 secs=30.0
+[2026-11-28T00:49:20] START E10_repA_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:49:57] DONE  E10_repA_sage/seed_1 PR-AUC=0.6461 secs=36.1
+[2026-11-28T00:49:57] START E10_repB_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:50:27] DONE  E10_repB_sage/seed_0 PR-AUC=0.5959 secs=30.0
+[2026-11-28T00:50:27] START E10_repB_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:51:08] DONE  E10_repB_sage/seed_1 PR-AUC=0.6461 secs=40.8
+[2026-11-28T00:51:08] START E10_repA_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-28T00:51:32] DONE  E10_repA_racsage/seed_0 PR-AUC=0.5572 secs=23.3
+[2026-11-28T00:51:32] START E10_repA_racsage/seed_1 model=racsage view=LOCAL protocol=P4
+[2026-11-28T00:52:12] DONE  E10_repA_racsage/seed_1 PR-AUC=0.6327 secs=40.1
+[2026-11-28T00:52:12] START E10_repB_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-28T00:52:35] DONE  E10_repB_racsage/seed_0 PR-AUC=0.5572 secs=22.8
+[2026-11-28T00:52:35] START E10_repB_racsage/seed_1 model=racsage view=LOCAL protocol=P4
+[2026-11-28T00:53:17] DONE  E10_repB_racsage/seed_1 PR-AUC=0.6327 secs=41.7
+[2026-11-28T00:53:17] SUITE E11: 6 cells
+[2026-11-28T00:53:17] START E11_graphstats/seed_0 model=graphstats view=FULL protocol=P4
+[2026-11-28T00:53:28] DONE  E11_graphstats/seed_0 PR-AUC=0.7260 secs=10.3
+[2026-11-28T00:53:28] START E11_graphstats/seed_1 model=graphstats view=FULL protocol=P4
+[2026-11-28T00:53:32] DONE  E11_graphstats/seed_1 PR-AUC=0.7268 secs=3.1
+[2026-11-28T00:53:32] START E11_extratrees/seed_0 model=extratrees view=FULL protocol=P4
+[2026-11-28T00:53:35] DONE  E11_extratrees/seed_0 PR-AUC=0.7300 secs=3.0
+[2026-11-28T00:53:35] START E11_extratrees/seed_1 model=extratrees view=FULL protocol=P4
+[2026-11-28T00:53:39] DONE  E11_extratrees/seed_1 PR-AUC=0.7283 secs=3.4
+[2026-11-28T00:53:39] START E11_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T00:53:43] DONE  E11_xgb/seed_0 PR-AUC=0.7227 secs=4.6
+[2026-11-28T00:53:43] START E11_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-28T00:53:48] DONE  E11_xgb/seed_1 PR-AUC=0.7277 secs=4.5
+[2026-11-28T00:53:48] SUITE E12: 14 cells
+[2026-11-28T00:53:48] START E12_LOCAL_TIME_sage/seed_0 model=sage view=LOCAL_TIME protocol=P4
+[2026-11-28T00:54:31] DONE  E12_LOCAL_TIME_sage/seed_0 PR-AUC=0.5975 secs=37.6
+[2026-11-28T00:54:31] START E12_LOCAL_TIME_sage/seed_1 model=sage view=LOCAL_TIME protocol=P4
+[2026-11-28T00:55:09] DONE  E12_LOCAL_TIME_sage/seed_1 PR-AUC=0.6077 secs=37.8
+[2026-11-28T00:55:09] START E12_LOCAL_TIME_racsage/seed_0 model=racsage view=LOCAL_TIME protocol=P4
+[2026-11-28T00:55:46] DONE  E12_LOCAL_TIME_racsage/seed_0 PR-AUC=0.6511 secs=36.4
+[2026-11-28T00:55:46] START E12_LOCAL_TIME_racsage/seed_1 model=racsage view=LOCAL_TIME protocol=P4
+[2026-11-28T00:56:22] DONE  E12_LOCAL_TIME_racsage/seed_1 PR-AUC=0.5944 secs=36.4
+[2026-11-28T00:56:22] START E12_FULL_TIME_sage/seed_0 model=sage view=FULL_TIME protocol=P4
+[2026-11-28T00:56:48] DONE  E12_FULL_TIME_sage/seed_0 PR-AUC=0.5108 secs=25.6
+[2026-11-28T00:56:48] START E12_FULL_TIME_sage/seed_1 model=sage view=FULL_TIME protocol=P4
+[2026-11-28T00:57:25] DONE  E12_FULL_TIME_sage/seed_1 PR-AUC=0.5841 secs=36.1
+[2026-11-28T00:57:25] START E12_FULL_TIME_racsage/seed_0 model=racsage view=FULL_TIME protocol=P4
+[2026-11-28T00:57:59] DONE  E12_FULL_TIME_racsage/seed_0 PR-AUC=0.5643 secs=34.0
+[2026-11-28T00:57:59] START E12_FULL_TIME_racsage/seed_1 model=racsage view=FULL_TIME protocol=P4
+[2026-11-28T00:58:49] DONE  E12_FULL_TIME_racsage/seed_1 PR-AUC=0.4527 secs=49.7
+[2026-11-28T00:58:49] START E12_roll_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T00:58:57] DONE  E12_roll_xgb/seed_0 PR-AUC=0.2828 secs=7.4
+[2026-11-28T00:58:57] START E12_roll_xgb/seed_1 model=xgb view=FULL protocol=P4
+[2026-11-28T00:59:03] DONE  E12_roll_xgb/seed_1 PR-AUC=0.3042 secs=6.6
+[2026-11-28T00:59:03] START E12_roll_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-28T00:59:46] DONE  E12_roll_sage/seed_0 PR-AUC=0.0690 secs=42.2
+[2026-11-28T00:59:46] START E12_roll_sage/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-28T01:00:42] DONE  E12_roll_sage/seed_1 PR-AUC=0.0840 secs=56.4
+[2026-11-28T01:00:42] START E12_roll_racsage/seed_0 model=racsage view=LOCAL protocol=P4
+[2026-11-28T01:01:42] DONE  E12_roll_racsage/seed_0 PR-AUC=0.0748 secs=59.4
+[2026-11-28T01:01:42] START E12_roll_racsage/seed_1 model=racsage view=LOCAL protocol=P4
+[2026-11-28T01:02:37] DONE  E12_roll_racsage/seed_1 PR-AUC=0.0851 secs=54.9
+[2026-11-28T01:02:45] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-28T01:06:06] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-28T01:06:10] CALIBRATION_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_calibration.csv
+[2026-11-28T01:06:16] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-28T01:06:19] SIGNIFICANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_significance.csv
+[2026-11-28T01:06:19] REPRODUCIBILITY_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_reproducibility.csv
+[2026-11-28T01:06:19] COUNTERFACTUAL_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_counterfactual.csv
+[2026-11-28T01:06:21] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-28T01:06:21] FINISHED

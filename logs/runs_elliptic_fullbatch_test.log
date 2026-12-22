@@ -1,0 +1,24 @@
+[2026-11-27T22:46:27] LAUNCH suite=E1 mode=elliptic seeds=[0] force=False
+[2026-11-27T22:46:27] DATA_RESOLVED=elliptic
+[2026-11-27T22:46:40] SUITE E1: 8 cells
+[2026-11-27T22:46:40] START E1_P1_sage/seed_0 model=sage view=FULL protocol=P1
+[2026-11-27T22:46:47] ERROR E1_P1_sage/seed_0: OutOfMemoryError: CUDA out of memory. Tried to allocate 1.18 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the allocated memory 4.58 GiB is allocated by PyTorch, and 28.80 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[2026-11-27T22:46:47] START E1_P1_xgb/seed_0 model=xgb view=FULL protocol=P1
+[2026-11-27T22:46:53] DONE  E1_P1_xgb/seed_0 PR-AUC=0.9857 secs=5.5
+[2026-11-27T22:46:53] START E1_P2_sage/seed_0 model=sage view=FULL protocol=P2
+[2026-11-27T22:46:55] ERROR E1_P2_sage/seed_0: OutOfMemoryError: CUDA out of memory. Tried to allocate 1.18 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the allocated memory 4.58 GiB is allocated by PyTorch, and 28.80 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[2026-11-27T22:46:55] START E1_P2_xgb/seed_0 model=xgb view=FULL protocol=P2
+[2026-11-27T22:47:00] DONE  E1_P2_xgb/seed_0 PR-AUC=0.7227 secs=4.9
+[2026-11-27T22:47:00] START E1_P3_sage/seed_0 model=sage view=FULL protocol=P3
+[2026-11-27T22:47:03] DONE  E1_P3_sage/seed_0 PR-AUC=0.2222 secs=2.2
+[2026-11-27T22:47:03] START E1_P3_xgb/seed_0 model=xgb view=FULL protocol=P3
+[2026-11-27T22:47:08] DONE  E1_P3_xgb/seed_0 PR-AUC=0.7227 secs=4.8
+[2026-11-27T22:47:08] START E1_P4_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-27T22:47:09] DONE  E1_P4_sage/seed_0 PR-AUC=0.2098 secs=0.9
+[2026-11-27T22:47:09] START E1_P4_xgb/seed_0 model=xgb view=LOCAL protocol=P4
+[2026-11-27T22:47:12] DONE  E1_P4_xgb/seed_0 PR-AUC=0.6908 secs=2.8
+[2026-11-27T22:47:12] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_fast\summary.csv
+[2026-11-27T22:47:15] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_fast\analysis_leakage.csv
+[2026-11-27T22:47:20] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_fast\analysis_feature_provenance.csv
+[2026-11-27T22:47:20] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic_fast\analysis_resources.csv
+[2026-11-27T22:47:20] FINISHED

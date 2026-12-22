@@ -1,0 +1,112 @@
+[2026-11-29T21:16:39] LAUNCH suite=E21 mode=elliptic seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=False
+[2026-11-29T21:16:39] DATA_RESOLVED=elliptic
+[2026-11-29T21:16:50] SUITE E21: 50 cells
+[2026-11-29T21:16:50] START E21_lr/seed_0 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:51] DONE  E21_lr/seed_0 PR-AUC=0.1718 secs=0.8
+[2026-11-29T21:16:51] START E21_lr/seed_1 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:52] DONE  E21_lr/seed_1 PR-AUC=0.1718 secs=0.8
+[2026-11-29T21:16:52] START E21_lr/seed_2 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:53] DONE  E21_lr/seed_2 PR-AUC=0.1718 secs=0.9
+[2026-11-29T21:16:53] START E21_lr/seed_3 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:54] DONE  E21_lr/seed_3 PR-AUC=0.1718 secs=0.9
+[2026-11-29T21:16:54] START E21_lr/seed_4 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:55] DONE  E21_lr/seed_4 PR-AUC=0.1718 secs=0.8
+[2026-11-29T21:16:55] START E21_lr/seed_5 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:56] DONE  E21_lr/seed_5 PR-AUC=0.1718 secs=0.8
+[2026-11-29T21:16:56] START E21_lr/seed_6 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:57] DONE  E21_lr/seed_6 PR-AUC=0.1718 secs=0.9
+[2026-11-29T21:16:57] START E21_lr/seed_7 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:16:58] DONE  E21_lr/seed_7 PR-AUC=0.1718 secs=0.8
+[2026-11-29T21:16:58] START E21_lr/seed_8 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:17:00] DONE  E21_lr/seed_8 PR-AUC=0.1718 secs=1.0
+[2026-11-29T21:17:00] START E21_lr/seed_9 model=lr view=LOCAL protocol=P4
+[2026-11-29T21:17:01] DONE  E21_lr/seed_9 PR-AUC=0.1718 secs=0.9
+[2026-11-29T21:17:01] START E21_rf/seed_0 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:05] DONE  E21_rf/seed_0 PR-AUC=0.7230 secs=3.7
+[2026-11-29T21:17:05] START E21_rf/seed_1 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:09] DONE  E21_rf/seed_1 PR-AUC=0.7225 secs=3.5
+[2026-11-29T21:17:09] START E21_rf/seed_2 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:12] DONE  E21_rf/seed_2 PR-AUC=0.7228 secs=3.4
+[2026-11-29T21:17:12] START E21_rf/seed_3 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:16] DONE  E21_rf/seed_3 PR-AUC=0.7227 secs=3.4
+[2026-11-29T21:17:16] START E21_rf/seed_4 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:19] DONE  E21_rf/seed_4 PR-AUC=0.7225 secs=3.5
+[2026-11-29T21:17:19] START E21_rf/seed_5 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:23] DONE  E21_rf/seed_5 PR-AUC=0.7181 secs=3.4
+[2026-11-29T21:17:23] START E21_rf/seed_6 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:27] DONE  E21_rf/seed_6 PR-AUC=0.7237 secs=3.5
+[2026-11-29T21:17:27] START E21_rf/seed_7 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:31] DONE  E21_rf/seed_7 PR-AUC=0.7216 secs=3.8
+[2026-11-29T21:17:31] START E21_rf/seed_8 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:35] DONE  E21_rf/seed_8 PR-AUC=0.7181 secs=3.9
+[2026-11-29T21:17:35] START E21_rf/seed_9 model=rf view=LOCAL protocol=P4
+[2026-11-29T21:17:39] DONE  E21_rf/seed_9 PR-AUC=0.7156 secs=3.7
+[2026-11-29T21:17:39] START E21_extratrees/seed_0 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:42] DONE  E21_extratrees/seed_0 PR-AUC=0.7165 secs=2.5
+[2026-11-29T21:17:42] START E21_extratrees/seed_1 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:44] DONE  E21_extratrees/seed_1 PR-AUC=0.7150 secs=2.5
+[2026-11-29T21:17:44] START E21_extratrees/seed_2 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:47] DONE  E21_extratrees/seed_2 PR-AUC=0.7173 secs=2.4
+[2026-11-29T21:17:47] START E21_extratrees/seed_3 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:49] DONE  E21_extratrees/seed_3 PR-AUC=0.7186 secs=2.4
+[2026-11-29T21:17:49] START E21_extratrees/seed_4 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:52] DONE  E21_extratrees/seed_4 PR-AUC=0.7165 secs=2.5
+[2026-11-29T21:17:52] START E21_extratrees/seed_5 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:55] DONE  E21_extratrees/seed_5 PR-AUC=0.7188 secs=2.4
+[2026-11-29T21:17:55] START E21_extratrees/seed_6 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:17:57] DONE  E21_extratrees/seed_6 PR-AUC=0.7187 secs=2.4
+[2026-11-29T21:17:57] START E21_extratrees/seed_7 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:18:00] DONE  E21_extratrees/seed_7 PR-AUC=0.7177 secs=2.5
+[2026-11-29T21:18:00] START E21_extratrees/seed_8 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:18:02] DONE  E21_extratrees/seed_8 PR-AUC=0.7170 secs=2.2
+[2026-11-29T21:18:02] START E21_extratrees/seed_9 model=extratrees view=LOCAL protocol=P4
+[2026-11-29T21:18:05] DONE  E21_extratrees/seed_9 PR-AUC=0.7159 secs=1.9
+[2026-11-29T21:18:05] START E21_xgb/seed_0 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:07] DONE  E21_xgb/seed_0 PR-AUC=0.6908 secs=2.6
+[2026-11-29T21:18:07] START E21_xgb/seed_1 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:10] DONE  E21_xgb/seed_1 PR-AUC=0.6999 secs=2.6
+[2026-11-29T21:18:10] START E21_xgb/seed_2 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:13] DONE  E21_xgb/seed_2 PR-AUC=0.6939 secs=2.4
+[2026-11-29T21:18:13] START E21_xgb/seed_3 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:16] DONE  E21_xgb/seed_3 PR-AUC=0.6903 secs=2.9
+[2026-11-29T21:18:16] START E21_xgb/seed_4 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:19] DONE  E21_xgb/seed_4 PR-AUC=0.6931 secs=2.4
+[2026-11-29T21:18:19] START E21_xgb/seed_5 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:21] DONE  E21_xgb/seed_5 PR-AUC=0.6871 secs=2.6
+[2026-11-29T21:18:21] START E21_xgb/seed_6 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:24] DONE  E21_xgb/seed_6 PR-AUC=0.6963 secs=2.5
+[2026-11-29T21:18:24] START E21_xgb/seed_7 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:27] DONE  E21_xgb/seed_7 PR-AUC=0.6927 secs=2.6
+[2026-11-29T21:18:27] START E21_xgb/seed_8 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:30] DONE  E21_xgb/seed_8 PR-AUC=0.6893 secs=2.6
+[2026-11-29T21:18:30] START E21_xgb/seed_9 model=xgb view=LOCAL protocol=P4
+[2026-11-29T21:18:33] DONE  E21_xgb/seed_9 PR-AUC=0.6891 secs=2.4
+[2026-11-29T21:18:33] START E21_lgbm/seed_0 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:35] DONE  E21_lgbm/seed_0 PR-AUC=0.6744 secs=2.1
+[2026-11-29T21:18:35] START E21_lgbm/seed_1 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:37] DONE  E21_lgbm/seed_1 PR-AUC=0.6744 secs=2.1
+[2026-11-29T21:18:37] START E21_lgbm/seed_2 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:39] DONE  E21_lgbm/seed_2 PR-AUC=0.6744 secs=2.0
+[2026-11-29T21:18:39] START E21_lgbm/seed_3 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:42] DONE  E21_lgbm/seed_3 PR-AUC=0.6744 secs=2.2
+[2026-11-29T21:18:42] START E21_lgbm/seed_4 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:44] DONE  E21_lgbm/seed_4 PR-AUC=0.6744 secs=2.3
+[2026-11-29T21:18:44] START E21_lgbm/seed_5 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:47] DONE  E21_lgbm/seed_5 PR-AUC=0.6744 secs=2.3
+[2026-11-29T21:18:47] START E21_lgbm/seed_6 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:49] DONE  E21_lgbm/seed_6 PR-AUC=0.6744 secs=2.2
+[2026-11-29T21:18:49] START E21_lgbm/seed_7 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:52] DONE  E21_lgbm/seed_7 PR-AUC=0.6744 secs=2.3
+[2026-11-29T21:18:52] START E21_lgbm/seed_8 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:55] DONE  E21_lgbm/seed_8 PR-AUC=0.6744 secs=2.3
+[2026-11-29T21:18:55] START E21_lgbm/seed_9 model=lgbm view=LOCAL protocol=P4
+[2026-11-29T21:18:57] DONE  E21_lgbm/seed_9 PR-AUC=0.6744 secs=2.3
+[2026-11-29T21:18:59] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-29T21:22:31] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-29T21:22:32] CALIBRATION_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_calibration.csv
+[2026-11-29T21:22:37] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-29T21:22:40] SIGNIFICANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_significance.csv
+[2026-11-29T21:22:41] REPRODUCIBILITY_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_reproducibility.csv
+[2026-11-29T21:22:41] COUNTERFACTUAL_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_counterfactual.csv
+[2026-11-29T21:22:41] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-29T21:22:41] FINISHED

@@ -1,0 +1,3 @@
+﻿model,n_seeds,mean_edge_removal_delta,std_edge_removal_delta
+sage,2,0.6019498705863953,0.020103540977514323
+racsage,2,0.4920104444026947,0.1371827235468962

@@ -1,0 +1,48 @@
+[2026-11-29T17:10:45] LAUNCH suite=E16 mode=elliptic seeds=[0, 1, 2] force=True
+[2026-11-29T17:10:45] DATA_RESOLVED=elliptic
+[2026-11-29T17:10:59] SUITE E16: 18 cells
+[2026-11-29T17:10:59] START E16_sage_LOCAL/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-29T17:11:34] DONE  E16_sage_LOCAL/seed_0 PR-AUC=0.5959 secs=32.3
+[2026-11-29T17:11:34] START E16_sage_LOCAL/seed_1 model=sage view=LOCAL protocol=P4
+[2026-11-29T17:12:15] DONE  E16_sage_LOCAL/seed_1 PR-AUC=0.6461 secs=40.9
+[2026-11-29T17:12:15] START E16_sage_LOCAL/seed_2 model=sage view=LOCAL protocol=P4
+[2026-11-29T17:12:54] DONE  E16_sage_LOCAL/seed_2 PR-AUC=0.5481 secs=38.4
+[2026-11-29T17:12:54] START E16_sage_FULL/seed_0 model=sage view=FULL protocol=P4
+[2026-11-29T17:13:37] DONE  E16_sage_FULL/seed_0 PR-AUC=0.4464 secs=42.4
+[2026-11-29T17:13:37] START E16_sage_FULL/seed_1 model=sage view=FULL protocol=P4
+[2026-11-29T17:14:13] DONE  E16_sage_FULL/seed_1 PR-AUC=0.5043 secs=36.1
+[2026-11-29T17:14:13] START E16_sage_FULL/seed_2 model=sage view=FULL protocol=P4
+[2026-11-29T17:14:55] DONE  E16_sage_FULL/seed_2 PR-AUC=0.5512 secs=41.6
+[2026-11-29T17:14:55] START E16_racsagev2_LOCAL/seed_0 model=racsagev2 view=LOCAL protocol=P4
+[2026-11-29T17:15:24] DONE  E16_racsagev2_LOCAL/seed_0 PR-AUC=0.4593 secs=28.6
+[2026-11-29T17:15:24] START E16_racsagev2_LOCAL/seed_1 model=racsagev2 view=LOCAL protocol=P4
+[2026-11-29T17:15:54] DONE  E16_racsagev2_LOCAL/seed_1 PR-AUC=0.5216 secs=29.9
+[2026-11-29T17:15:54] START E16_racsagev2_LOCAL/seed_2 model=racsagev2 view=LOCAL protocol=P4
+[2026-11-29T17:16:22] DONE  E16_racsagev2_LOCAL/seed_2 PR-AUC=0.5289 secs=26.9
+[2026-11-29T17:16:22] START E16_racsagev2_FULL_l0/seed_0 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:16:48] DONE  E16_racsagev2_FULL_l0/seed_0 PR-AUC=0.4844 secs=26.5
+[2026-11-29T17:16:48] START E16_racsagev2_FULL_l0/seed_1 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:17:22] DONE  E16_racsagev2_FULL_l0/seed_1 PR-AUC=0.3678 secs=33.2
+[2026-11-29T17:17:22] START E16_racsagev2_FULL_l0/seed_2 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:17:49] DONE  E16_racsagev2_FULL_l0/seed_2 PR-AUC=0.5192 secs=26.9
+[2026-11-29T17:17:49] START E16_racsagev2_FULL_l05/seed_0 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:18:18] DONE  E16_racsagev2_FULL_l05/seed_0 PR-AUC=0.4355 secs=28.1
+[2026-11-29T17:18:18] START E16_racsagev2_FULL_l05/seed_1 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:18:42] DONE  E16_racsagev2_FULL_l05/seed_1 PR-AUC=0.4415 secs=23.7
+[2026-11-29T17:18:42] START E16_racsagev2_FULL_l05/seed_2 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:19:03] DONE  E16_racsagev2_FULL_l05/seed_2 PR-AUC=0.6001 secs=21.6
+[2026-11-29T17:19:03] START E16_racsagev2_FULL_l2/seed_0 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:19:26] DONE  E16_racsagev2_FULL_l2/seed_0 PR-AUC=0.5372 secs=21.8
+[2026-11-29T17:19:26] START E16_racsagev2_FULL_l2/seed_1 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:19:47] DONE  E16_racsagev2_FULL_l2/seed_1 PR-AUC=0.5237 secs=21.6
+[2026-11-29T17:19:47] START E16_racsagev2_FULL_l2/seed_2 model=racsagev2 view=FULL protocol=P4
+[2026-11-29T17:20:10] DONE  E16_racsagev2_FULL_l2/seed_2 PR-AUC=0.5856 secs=21.8
+[2026-11-29T17:20:11] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-29T17:24:17] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-29T17:24:19] CALIBRATION_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_calibration.csv
+[2026-11-29T17:24:24] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-29T17:24:28] SIGNIFICANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_significance.csv
+[2026-11-29T17:24:28] REPRODUCIBILITY_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_reproducibility.csv
+[2026-11-29T17:24:29] COUNTERFACTUAL_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_counterfactual.csv
+[2026-11-29T17:24:29] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-29T17:24:29] FINISHED

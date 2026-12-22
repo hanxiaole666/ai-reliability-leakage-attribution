@@ -1,0 +1,6 @@
+[2026-11-29T22:04:41] LAUNCH suite=E22 mode=elliptic seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=False
+[2026-11-29T22:04:41] DATA_RESOLVED=elliptic
+[2026-11-29T22:04:56] SUITE E22: 30 cells
+[2026-11-29T22:04:56] START E22_P1_sage/seed_0 model=sage view=FULL protocol=P1
+[2026-11-29T22:13:59] DONE  E22_P1_sage/seed_0 PR-AUC=0.9305 secs=539.9
+[2026-11-29T22:13:59] START E22_P1_sage/seed_1 model=sage view=FULL protocol=P1

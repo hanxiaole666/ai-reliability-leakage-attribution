@@ -1,0 +1,3 @@
+﻿group,n_features,mean_abs_corr,max_abs_corr
+past_incoming,36,0.04491945669267969,0.8841065027077837
+future_outgoing,36,0.02851246453123561,0.2672228668756216

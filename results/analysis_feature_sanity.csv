@@ -1,0 +1,10 @@
+﻿check,block,mean_mi,sum_mi,mean_abs,std_mean,label,test_pr_auc
+mutual_information,local,0.0782206506868014,7.274520513872529,0.3891126215457916,1.0,,
+mutual_information,aggregate,0.054779837221297756,3.9441482799334384,0.5202333927154541,1.0,,
+label_permutation,local,,,,,real,0.14740074063205305
+label_permutation,local,,,,,permuted,0.06752692730631304
+label_permutation,aggregate,,,,,real,0.31955516764935327
+label_permutation,aggregate,,,,,permuted,0.06608322190603863
+label_permutation,full,,,,,real,0.22918350617639005
+label_permutation,full,,,,,permuted,0.06713035495936155
+aggregate_only_standardised,full,,,,,,0.25288496910262626

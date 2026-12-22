@@ -1,0 +1,134 @@
+{
+  "txId": 114648386,
+  "time_step": 38,
+  "label": "1",
+  "in_out_degree": 2,
+  "P1": {
+    "name": "P1",
+    "verdict": "INVALID",
+    "valid": false,
+    "strictly_valid": false,
+    "per_channel": {
+      "edge": [
+        {
+          "item": "edge.outgoing_same_step",
+          "availability": "unresolved",
+          "note": "symmetrised edges may read same-step successors"
+        }
+      ],
+      "split": [
+        {
+          "item": "split.co_location",
+          "availability": "future",
+          "note": "test time step intersects training (transductive co-location)"
+        }
+      ],
+      "feat": [
+        {
+          "item": "feature.aggregate_direction",
+          "availability": "unresolved",
+          "note": "temporal direction of aggregate not identifiable"
+        },
+        {
+          "item": "feature.aggregate_same_step",
+          "availability": "unresolved",
+          "note": "aggregates may include same-step neighbours"
+        },
+        {
+          "item": "feature.local",
+          "availability": "available",
+          "note": "local features assumed available at decision time"
+        }
+      ],
+      "label": [
+        {
+          "item": "label.train_only",
+          "availability": "available",
+          "note": ""
+        }
+      ]
+    },
+    "violations": [
+      "split.co_location"
+    ],
+    "unresolved": [
+      "edge.outgoing_same_step",
+      "feature.aggregate_direction",
+      "feature.aggregate_same_step"
+    ]
+  },
+  "P4": {
+    "name": "P4",
+    "verdict": "VALID",
+    "valid": true,
+    "strictly_valid": true,
+    "per_channel": {
+      "edge": [
+        {
+          "item": "edge.incoming_flow_order",
+          "availability": "available",
+          "note": "incoming t_src<=t_dst edges; same-step order proxied by value-flow direction"
+        }
+      ],
+      "split": [
+        {
+          "item": "split.disjoint",
+          "availability": "available",
+          "note": ""
+        }
+      ],
+      "feat": [
+        {
+          "item": "feature.local",
+          "availability": "available",
+          "note": "local features assumed available at decision time"
+        }
+      ],
+      "label": [
+        {
+          "item": "label.train_only",
+          "availability": "available",
+          "note": ""
+        }
+      ]
+    },
+    "violations": [],
+    "unresolved": []
+  },
+  "P1_bounds": {
+    "edge": [
+      0.0,
+      1.0
+    ],
+    "split": [
+      0.0,
+      1.0
+    ],
+    "feat": [
+      0.0,
+      1.0
+    ],
+    "label": [
+      0.0,
+      0.0
+    ]
+  },
+  "P4_bounds": {
+    "edge": [
+      0.0,
+      0.0
+    ],
+    "split": [
+      0.0,
+      0.0
+    ],
+    "feat": [
+      0.0,
+      0.0
+    ],
+    "label": [
+      0.0,
+      0.0
+    ]
+  }
+}

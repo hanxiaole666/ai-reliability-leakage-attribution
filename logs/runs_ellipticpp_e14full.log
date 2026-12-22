@@ -1,0 +1,19 @@
+[2026-11-28T02:25:27] LAUNCH suite=E14 mode=ellipticpp seeds=[0] force=False
+[2026-11-28T02:25:27] DATA_RESOLVED=ellipticpp
+[2026-11-28T02:25:43] SUITE E14: 8 cells
+[2026-11-28T02:25:43] SKIP completed E14_xgb/seed_0
+[2026-11-28T02:25:43] SKIP completed E14_sage/seed_0
+[2026-11-28T02:25:43] SKIP completed E14_racsage/seed_0
+[2026-11-28T02:25:43] SKIP completed E14_mlp/seed_0
+[2026-11-28T02:25:43] START E14_full_xgb/seed_0 model=xgb view=FULL protocol=P4
+[2026-11-28T02:25:50] DONE  E14_full_xgb/seed_0 PR-AUC=0.7305 secs=6.2
+[2026-11-28T02:25:50] START E14_full_sage/seed_0 model=sage view=FULL protocol=P4
+[2026-11-28T02:26:16] ERROR E14_full_sage/seed_0: ValueError: Input contains NaN.
+[2026-11-28T02:26:30] START E14_full_racsage/seed_0 model=racsage view=FULL protocol=P4
+[2026-11-28T02:26:35] ERROR E14_full_racsage/seed_0: ValueError: Input contains NaN.
+[2026-11-28T02:26:37] START E14_full_mlp/seed_0 model=mlp view=FULL protocol=P4
+[2026-11-28T02:26:39] ERROR E14_full_mlp/seed_0: ValueError: Input contains NaN.
+[2026-11-28T02:26:44] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\summary.csv
+[2026-11-28T02:26:49] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\analysis_feature_provenance.csv
+[2026-11-28T02:26:57] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_ellipticpp\analysis_resources.csv
+[2026-11-28T02:26:57] FINISHED

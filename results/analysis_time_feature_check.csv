@@ -1,0 +1,5 @@
+﻿check,value,detail
+time_step_column_in_x_local,0.0,raw time_step is separate from f1..f93; kept in bundle.time
+time_equals_f1,0.0,fraction of rows where time_step equals f1
+max_abs_corr_f1_f93_with_time,0.5731546594253213,argmax local column f3
+ridge_r2_predict_time_from_local,0.3817825348494973,"Ridge on 93 local features, 75/25 split"

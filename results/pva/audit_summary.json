@@ -1,0 +1,10 @@
+{
+  "n_graphs": 4,
+  "n_certificates": 24,
+  "verdict_counts": {
+    "INVALID": 12,
+    "QUALIFIED": 12
+  },
+  "n_identifiability_rows": 6,
+  "all_point_identified": false
+}

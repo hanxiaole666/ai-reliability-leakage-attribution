@@ -1,0 +1,27 @@
+[2026-11-30T08:45:06] DATA_RESOLVED=elliptic2 components=121810
+[2026-11-30T08:45:10] DONE E29_P1_xgb/seed_0 PR-AUC=0.0263
+[2026-11-30T08:45:15] DONE E29_P1_logreg/seed_0 PR-AUC=0.0243
+[2026-11-30T08:45:17] DONE E29_P2_xgb/seed_0 PR-AUC=0.0203
+[2026-11-30T08:45:19] DONE E29_P2_logreg/seed_0 PR-AUC=0.0221
+[2026-11-30T08:45:21] DONE E29_P3_xgb/seed_0 PR-AUC=0.0212
+[2026-11-30T08:45:23] DONE E29_P3_logreg/seed_0 PR-AUC=0.0198
+[2026-11-30T08:45:24] DONE E29_P4_xgb/seed_0 PR-AUC=0.0203
+[2026-11-30T08:45:24] DONE E29_P4_logreg/seed_0 PR-AUC=0.0211
+[2026-11-30T08:45:28] DONE E29_P2b_xgb/seed_0 PR-AUC=0.0271
+[2026-11-30T08:45:32] DONE E29_P2b_logreg/seed_0 PR-AUC=0.0268
+[2026-11-30T08:45:34] DONE E29_P5_xgb/seed_0 PR-AUC=0.0240
+[2026-11-30T08:45:38] DONE E29_P5_logreg/seed_0 PR-AUC=0.0236
+                  mean  std  size
+exp_id                           
+E29_P1_logreg   0.0243  NaN     1
+E29_P1_xgb      0.0263  NaN     1
+E29_P2_logreg   0.0221  NaN     1
+E29_P2_xgb      0.0203  NaN     1
+E29_P2b_logreg  0.0268  NaN     1
+E29_P2b_xgb     0.0271  NaN     1
+E29_P3_logreg   0.0198  NaN     1
+E29_P3_xgb      0.0212  NaN     1
+E29_P4_logreg   0.0211  NaN     1
+E29_P4_xgb      0.0203  NaN     1
+E29_P5_logreg   0.0236  NaN     1
+E29_P5_xgb      0.0240  NaN     1

@@ -1,0 +1,61 @@
+{
+  "certificate": {
+    "name": "P4v_chrono_strictpast_LOCAL",
+    "verdict": "VALID",
+    "valid": true,
+    "strictly_valid": true,
+    "per_channel": {
+      "edge": [
+        {
+          "item": "edge.incoming_strict_past",
+          "availability": "available",
+          "note": "incoming edges with t_src < t_dst, unambiguously in the past"
+        },
+        {
+          "item": "edge.incoming_same_step",
+          "availability": "available",
+          "note": "same-step incoming edges; intra-step order observed"
+        }
+      ],
+      "split": [
+        {
+          "item": "split.disjoint",
+          "availability": "available",
+          "note": ""
+        }
+      ],
+      "feat": [
+        {
+          "item": "feature.local",
+          "availability": "available",
+          "note": "local features assumed available at decision time"
+        }
+      ],
+      "label": [
+        {
+          "item": "label.train_only",
+          "availability": "available",
+          "note": ""
+        }
+      ]
+    },
+    "violations": [],
+    "unresolved": []
+  },
+  "protocol": {
+    "name": "P4v_chrono_strictpast_LOCAL",
+    "split": "chronological",
+    "edge_policy": "incoming_past_or_same",
+    "view": "LOCAL",
+    "label_use": "train_only",
+    "cross_step_future_edges": 0,
+    "within_step_order_known": true,
+    "aggregate_direction": "past_only",
+    "test_period_in_train": false,
+    "edge_time_recorded": true
+  },
+  "prior": 0.0902,
+  "future_after_filter": 0,
+  "device": "cuda",
+  "edges_kept": 52799
+}

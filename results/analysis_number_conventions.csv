@@ -1,0 +1,42 @@
+﻿number,meaning,view,protocol,test_prior,seeds,source,note
+0.337,mixed-view GraphSAGE P1-P4 gap,FULL->LOCAL,P1-P4,0.097->0.063,10,Table II,descriptive mixed-view gap
+0.418,Elliptic GraphSAGE split inflation,FULL,P1-P2,0.097 vs 0.063,10,Table XXIV,raw PR-AUC delta
+0.397,Elliptic GraphSAGE co-location raw,FULL,P2b-P2,0.097 vs 0.063,10,Table XXIV,raw; lift 0.363
+0.363,Elliptic GraphSAGE co-location lift,FULL,(P2b-0.097)-(P2-0.063),0.097 vs 0.063,10,Table XXIV,prior-adjusted
+0.282,AMLSim GraphSAGE co-location raw,FULL,E33 P2b-P2,0.359 vs 0.141,10,Table XXIV,raw; lift 0.064; prior confounded
+0.064,AMLSim GraphSAGE co-location lift,FULL,(P2b-0.359)-(P2-0.141),0.359 vs 0.141,10,Table XXIV,prior-adjusted
+0.295,Elliptic LOCAL 2x2 co-location,LOCAL,P2b-P4,0.097 vs 0.063,10,Table XVI,"consistent with, not identified"
+0.5,AMLSim corrected GraphSAGE P2b,FULL,P2b,0.359,10,Table XXVI,5K induced subgraph
+0.1,AMLSim erroneous GraphSAGE P2b,FULL,P2b,0.089,10,configuration audit CSV,"20K sample, discarded"
+0.692,Elliptic XGBoost P4-LOCAL,LOCAL,P4,0.063,10,Tables II/III/IV,primary endpoint
+0.104,Elliptic2 XGBoost split inflation,FULL,P1-P2,0.023 vs 0.018,10,Table XXIV,raw; lift 0.089
+0.027,calibrated ECE lower endpoint,validation-only,Platt/isotonic,,10,Table VII,interval 0.027-0.032
+0.016,adjusted p display,,Holm,,10,Table IX,display convention
+0.467,Elliptic GraphSAGE relative split lift,FULL,split_lift/(P1-prior_P1),0.097 vs 0.063,10,Table XXIV,relative portability
+0.255,Elliptic XGBoost relative split lift,FULL,split_lift/(P1-prior_P1),0.097 vs 0.063,10,Table XXIV,relative portability
+0.525,AMLSim GraphSAGE relative split lift,FULL,split_lift/(P1-prior_P1),0.358 vs 0.141,10,Table XXIV,relative portability
+0.194,AMLSim XGBoost relative split lift,FULL,split_lift/(P1-prior_P1),0.358 vs 0.141,10,Table XXIV,relative portability
+0.206,Elliptic2 XGBoost relative split lift,FULL,split_lift/(P1-prior_P1),0.023 vs 0.018,10,Table XXIV,relative portability
+0.453,Elliptic GraphSAGE relative co-location lift,FULL,lift_delta/(P2b-prior_P2b),0.097 vs 0.063,10,Table XXIV,relative portability
+0.454,AMLSim GraphSAGE relative co-location lift,FULL,lift_delta/(P2b-prior_P2b),0.359 vs 0.141,10,Table XXIV,relative portability
+0.252,Elliptic XGBoost relative co-location lift,FULL,lift_delta/(P2b-prior_P2b),0.097 vs 0.063,10,Table XXIV,relative portability
+0.146,AMLSim XGBoost relative co-location lift,FULL,lift_delta/(P2b-prior_P2b),0.359 vs 0.141,10,Table XXIV,relative portability
+0.189,Elliptic2 XGBoost relative co-location lift,FULL,lift_delta/(P2b-prior_P2b),0.024 vs 0.018,10,Table XXIV,relative portability
+0.021,Elliptic GraphSAGE residual split protocol,FULL,P1-P2b,see priors,10,Table XXIV,after removing co-location
+0.95,Elliptic GraphSAGE raw TCL share of split protocol,FULL,ΔTCL/Δtotal,see priors,10,Table XXIV,nested share
+0.003,Elliptic XGBoost residual split protocol,FULL,P1-P2b,see priors,10,Table XXIV,after removing co-location
+0.988,Elliptic XGBoost raw TCL share of split protocol,FULL,ΔTCL/Δtotal,see priors,10,Table XXIV,nested share
+0.02,AMLSim GraphSAGE residual split protocol,FULL,P1-P2b,see priors,10,Table XXIV,after removing co-location
+0.934,AMLSim GraphSAGE raw TCL share of split protocol,FULL,ΔTCL/Δtotal,see priors,10,Table XXIV,nested share
+0.012,AMLSim XGBoost residual split protocol,FULL,P1-P2b,see priors,10,Table XXIV,after removing co-location
+0.954,AMLSim XGBoost raw TCL share of split protocol,FULL,ΔTCL/Δtotal,see priors,10,Table XXIV,nested share
+0.009,Elliptic2 XGBoost residual split protocol,FULL,P1-P2b,see priors,10,Table XXIV,after removing co-location
+0.913,Elliptic2 XGBoost raw TCL share of split protocol,FULL,ΔTCL/Δtotal,see priors,10,Table XXIV,nested share
+0.945,Elliptic GraphSAGE TCL share of lift loss,FULL,ΔTCL lift/Δ total lift,see priors,10,Table XXIV,same-denominator share
+0.987,Elliptic XGBoost TCL share of lift loss,FULL,ΔTCL lift/Δ total lift,see priors,10,Table XXIV,same-denominator share
+0.753,AMLSim GraphSAGE TCL share of lift loss,FULL,ΔTCL lift/Δ total lift,see priors,10,Table XXIV,same-denominator share
+0.711,AMLSim XGBoost TCL share of lift loss,FULL,ΔTCL lift/Δ total lift,see priors,10,Table XXIV,same-denominator share
+0.899,Elliptic2 XGBoost TCL share of lift loss,FULL,ΔTCL lift/Δ total lift,see priors,10,Table XXIV,same-denominator share
+0.271,AMLSim GraphSAGE mixed-view P2b FULL to P4 LOCAL gap,FULL->LOCAL,E33 P2b FULL - E27 P4 LOCAL,0.359 vs 0.141,10,§IX prose,not split evidence
+0.434,AMLSim XGBoost mixed-view P2b FULL to P4 LOCAL gap,FULL->LOCAL,E33 P2b FULL - E27 P4 LOCAL,0.359 vs 0.141,10,§IX prose,not split evidence
+0.071,MLP shuffled-zeroed point-estimate gap,FULL,aggregate shuffled vs zeroed,n/a,10,Table XXVIII,qualitative; within zeroed SD

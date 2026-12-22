@@ -1,0 +1,47 @@
+[2026-11-30T15:52:56] LAUNCH suite=E33 mode=amlsim seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=True
+[2026-11-30T15:52:56] DATA_RESOLVED=amlsim
+[2026-11-30T15:52:56] SUITE E33: 20 cells
+[2026-11-30T15:52:56] START E33_P2b_full_sage/seed_0 model=sage view=FULL protocol=P2b
+[2026-11-30T15:53:09] DONE  E33_P2b_full_sage/seed_0 PR-AUC=0.4851 secs=10.2
+[2026-11-30T15:53:09] START E33_P2b_full_sage/seed_1 model=sage view=FULL protocol=P2b
+[2026-11-30T15:53:16] DONE  E33_P2b_full_sage/seed_1 PR-AUC=0.5234 secs=6.9
+[2026-11-30T15:53:16] START E33_P2b_full_sage/seed_2 model=sage view=FULL protocol=P2b
+[2026-11-30T15:53:27] DONE  E33_P2b_full_sage/seed_2 PR-AUC=0.5512 secs=9.0
+[2026-11-30T15:53:27] START E33_P2b_full_sage/seed_3 model=sage view=FULL protocol=P2b
+[2026-11-30T15:53:38] DONE  E33_P2b_full_sage/seed_3 PR-AUC=0.5364 secs=10.3
+[2026-11-30T15:53:38] START E33_P2b_full_sage/seed_4 model=sage view=FULL protocol=P2b
+[2026-11-30T15:53:47] DONE  E33_P2b_full_sage/seed_4 PR-AUC=0.4539 secs=8.8
+[2026-11-30T15:53:47] START E33_P2b_full_sage/seed_5 model=sage view=FULL protocol=P2b
+[2026-11-30T15:53:57] DONE  E33_P2b_full_sage/seed_5 PR-AUC=0.5236 secs=9.6
+[2026-11-30T15:53:57] START E33_P2b_full_sage/seed_6 model=sage view=FULL protocol=P2b
+[2026-11-30T15:54:09] DONE  E33_P2b_full_sage/seed_6 PR-AUC=0.4666 secs=11.5
+[2026-11-30T15:54:09] START E33_P2b_full_sage/seed_7 model=sage view=FULL protocol=P2b
+[2026-11-30T15:54:18] DONE  E33_P2b_full_sage/seed_7 PR-AUC=0.5089 secs=8.9
+[2026-11-30T15:54:19] START E33_P2b_full_sage/seed_8 model=sage view=FULL protocol=P2b
+[2026-11-30T15:54:30] DONE  E33_P2b_full_sage/seed_8 PR-AUC=0.5010 secs=9.8
+[2026-11-30T15:54:31] START E33_P2b_full_sage/seed_9 model=sage view=FULL protocol=P2b
+[2026-11-30T15:54:42] DONE  E33_P2b_full_sage/seed_9 PR-AUC=0.4490 secs=10.3
+[2026-11-30T15:54:42] START E33_P2b_full_xgb/seed_0 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:10] DONE  E33_P2b_full_xgb/seed_0 PR-AUC=0.5547 secs=25.1
+[2026-11-30T15:55:10] START E33_P2b_full_xgb/seed_1 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:14] DONE  E33_P2b_full_xgb/seed_1 PR-AUC=0.5714 secs=1.3
+[2026-11-30T15:55:14] START E33_P2b_full_xgb/seed_2 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:16] DONE  E33_P2b_full_xgb/seed_2 PR-AUC=0.6373 secs=1.9
+[2026-11-30T15:55:16] START E33_P2b_full_xgb/seed_3 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:18] DONE  E33_P2b_full_xgb/seed_3 PR-AUC=0.5978 secs=1.1
+[2026-11-30T15:55:18] START E33_P2b_full_xgb/seed_4 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:19] DONE  E33_P2b_full_xgb/seed_4 PR-AUC=0.5567 secs=0.7
+[2026-11-30T15:55:19] START E33_P2b_full_xgb/seed_5 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:20] DONE  E33_P2b_full_xgb/seed_5 PR-AUC=0.5613 secs=1.3
+[2026-11-30T15:55:20] START E33_P2b_full_xgb/seed_6 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:23] DONE  E33_P2b_full_xgb/seed_6 PR-AUC=0.5711 secs=1.5
+[2026-11-30T15:55:23] START E33_P2b_full_xgb/seed_7 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:23] DONE  E33_P2b_full_xgb/seed_7 PR-AUC=0.5920 secs=0.7
+[2026-11-30T15:55:23] START E33_P2b_full_xgb/seed_8 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:25] DONE  E33_P2b_full_xgb/seed_8 PR-AUC=0.5785 secs=1.1
+[2026-11-30T15:55:25] START E33_P2b_full_xgb/seed_9 model=xgb view=FULL protocol=P2b
+[2026-11-30T15:55:26] DONE  E33_P2b_full_xgb/seed_9 PR-AUC=0.5626 secs=0.6
+[2026-11-30T15:55:34] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_amlsim\summary.csv
+[2026-11-30T15:55:53] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_amlsim\analysis_feature_provenance.csv
+[2026-11-30T15:55:54] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_amlsim\analysis_resources.csv
+[2026-11-30T15:55:54] FINISHED

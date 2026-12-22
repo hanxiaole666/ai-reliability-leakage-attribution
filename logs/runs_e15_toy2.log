@@ -1,0 +1,19 @@
+[2026-11-29T12:32:16] LAUNCH suite=E15 mode=toy seeds=[0] force=True
+[2026-11-29T12:32:16] DATA_RESOLVED=toy
+[2026-11-29T12:32:16] SUITE E15: 6 cells
+[2026-11-29T12:32:16] START E15_local_evolvesage/seed_0 model=evolvesage view=LOCAL protocol=P4
+[2026-11-29T12:32:20] DONE  E15_local_evolvesage/seed_0 PR-AUC=0.8242 secs=1.6
+[2026-11-29T12:32:20] START E15_full_evolvesage/seed_0 model=evolvesage view=FULL protocol=P4
+[2026-11-29T12:32:20] DONE  E15_full_evolvesage/seed_0 PR-AUC=0.8359 secs=0.5
+[2026-11-29T12:32:20] START E15_local_temporalsage/seed_0 model=temporalsage view=LOCAL protocol=P4
+[2026-11-29T12:32:22] DONE  E15_local_temporalsage/seed_0 PR-AUC=0.7829 secs=2.2
+[2026-11-29T12:32:22] START E15_full_temporalsage/seed_0 model=temporalsage view=FULL protocol=P4
+[2026-11-29T12:32:25] DONE  E15_full_temporalsage/seed_0 PR-AUC=0.8037 secs=2.3
+[2026-11-29T12:32:25] START E15_local_sage/seed_0 model=sage view=LOCAL protocol=P4
+[2026-11-29T12:32:25] DONE  E15_local_sage/seed_0 PR-AUC=0.7699 secs=0.4
+[2026-11-29T12:32:25] START E15_full_sage/seed_0 model=sage view=FULL protocol=P4
+[2026-11-29T12:32:26] DONE  E15_full_sage/seed_0 PR-AUC=0.7864 secs=0.4
+[2026-11-29T12:32:26] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_e15_toy\summary.csv
+[2026-11-29T12:32:26] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_e15_toy\analysis_feature_provenance.csv
+[2026-11-29T12:32:26] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_e15_toy\analysis_resources.csv
+[2026-11-29T12:32:26] FINISHED

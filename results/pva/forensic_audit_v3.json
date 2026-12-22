@@ -1,0 +1,98 @@
+[
+  {
+    "audit_id": "AUD-01",
+    "status": "passed",
+    "location": "A2 proofs; Prop3 application",
+    "claim_pointer": "interaction width 0.021 is about 5% (5.02%) of total 0.418",
+    "evidence_pointer": "a2_proofs.tex four-channel paragraph",
+    "check": "0.021/0.418=0.05024",
+    "result": "5.02% matches; wording is 'about 5%', not 'below 5%'",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-02",
+    "status": "passed",
+    "location": "A2 Prop2 application; worked example",
+    "claim_pointer": "split effect interval [0.397, 0.418]",
+    "evidence_pointer": "analysis_fixed_view.csv Elliptic GraphSAGE",
+    "check": "min=0.397, max=0.418",
+    "result": "both endpoints match CSV",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-03",
+    "status": "passed",
+    "location": "Leakage attribution",
+    "claim_pointer": "controlled co-location 0.133+/-0.037, priors 0.0631 vs 0.0622",
+    "evidence_pointer": "pva/colocation_controlled_summary.csv",
+    "check": "delta=0.1332 sd=0.0368 priors=0.0631/0.0622",
+    "result": "match",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-04",
+    "status": "passed",
+    "location": "Calibration",
+    "claim_pointer": "EM indistinguishable from oracle p=0.109",
+    "evidence_pointer": "pva/calib_em_vs_oracle_paired.csv",
+    "check": "sign_p values=[0.109]",
+    "result": "match",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-05",
+    "status": "passed",
+    "location": "A3 auditor",
+    "claim_pointer": "24 certificates",
+    "evidence_pointer": "pva/audit_summary.json",
+    "check": "n_certificates=24",
+    "result": "match",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-06",
+    "status": "passed",
+    "location": "Calibration",
+    "claim_pointer": "raw ECE 0.2203 test vs 0.1751 validation",
+    "evidence_pointer": "main.tex calibration paragraph",
+    "check": "check both values and split labels present",
+    "result": "match",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-07",
+    "status": "passed",
+    "location": "whole manuscript",
+    "claim_pointer": "no internal review artifacts",
+    "evidence_pointer": "main.tex scan",
+    "check": "hits=[]",
+    "result": "clean",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  },
+  {
+    "audit_id": "AUD-08",
+    "status": "passed",
+    "location": "Abstract",
+    "claim_pointer": "abstract carries 1-4 numeric anchors",
+    "evidence_pointer": "abstract",
+    "check": "anchors=['0.397', '0.418', '0.0325', '0.0241']",
+    "result": "ok",
+    "impact": "none",
+    "resolution_test": "no action",
+    "reviewer_overlap": "none identified"
+  }
+]

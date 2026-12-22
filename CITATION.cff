@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Auditing Prospective Validity in Temporal Graph Evaluation: A Replication Study of Information Availability and Prior Shift"
+abstract: "Prospective-Validity Certification (PVC), a three-valued information-availability calculus, partial-identification bounds for leakage-channel decomposition, and test-label-free prior-adaptive calibration, demonstrated on on-chain AML benchmarks."
+type: software
+authors:
+  - family-names: "Han"
+    given-names: "Xiaole"
+version: 0.1.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/hanxiaole666/ai-reliability-leakage-attribution.git"
+keywords:
+  - anti-money-laundering
+  - graph neural networks
+  - information leakage
+  - temporal evaluation
+  - reproducibility

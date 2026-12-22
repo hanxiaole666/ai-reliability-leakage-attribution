@@ -1,0 +1,101 @@
+[
+  {
+    "audit_id": "AUD-F1",
+    "status": "passed",
+    "location": "A2 application",
+    "claim_pointer": "interaction width 0.021 is about 5% (5.02%) of 0.418",
+    "evidence_pointer": "a2_proofs.tex; PDF text",
+    "check": "0.021/0.418=0.05024",
+    "result": "ratio 0.0502, printed 5.02 present=True",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F2",
+    "status": "passed",
+    "location": "Abstract; Sec VI-C; tab:certificates",
+    "claim_pointer": "24 certificates, 12 Invalid, 12 Qualified, 0 Valid",
+    "evidence_pointer": "audit_summary.json; PDF text",
+    "check": "verdict_counts={'INVALID': 12, 'QUALIFIED': 12}",
+    "result": "summary={'INVALID': 12, 'QUALIFIED': 12}, prose_12_12=True",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F3",
+    "status": "passed",
+    "location": "Leakage attribution",
+    "claim_pointer": "mean prior difference 0.0009 vs per-seed prior gap 0.0025",
+    "evidence_pointer": "PDF text",
+    "check": "both quantities present, stale 0.0026 absent",
+    "result": "0.0009=True, 0.0025=True, stale=False",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F4",
+    "status": "passed",
+    "location": "Leakage attribution; Discussion",
+    "claim_pointer": "0.133 (P4/LOCAL) and 0.264 (P2/FULL) labelled",
+    "evidence_pointer": "colocation_controlled_summary.csv; analysis_p2b_e38.csv; PDF",
+    "check": "both values and both comparator labels present",
+    "result": "labels=(True, True)",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F5",
+    "status": "passed",
+    "location": "Abstract; tab:calib10",
+    "claim_pointer": "GraphSAGE val Platt 0.0325, EM 0.0241, oracle 0.0212",
+    "evidence_pointer": "calib_baseline_unified.csv; calib_em_vs_oracle_paired.csv",
+    "check": "ten-seed means recomputed and compared to prose",
+    "result": "csv_mean=0.0325/0.0241, prose present=True",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F6",
+    "status": "passed",
+    "location": "tab:calib10 caption text",
+    "claim_pointer": "EM vs validation Platt paired Wilcoxon p=0.0029",
+    "evidence_pointer": "calib_baseline_unified.csv recompute",
+    "check": "recomputed p=0.0029",
+    "result": "p=0.0029, in addenda=True",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F7",
+    "status": "passed",
+    "location": "Data and code availability",
+    "claim_pointer": "real repository URL and exact section title",
+    "evidence_pointer": "PDF text",
+    "check": "check URL and heading",
+    "result": "url=True, heading=True",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F8",
+    "status": "passed",
+    "location": "whole manuscript",
+    "claim_pointer": "no internal language or fabricated URL",
+    "evidence_pointer": "PDF text scan",
+    "check": "regex scan",
+    "result": "hits=[]",
+    "impact": "none",
+    "resolution_test": "no action"
+  },
+  {
+    "audit_id": "AUD-F9",
+    "status": "passed",
+    "location": "Data availability; Appendix A",
+    "claim_pointer": "claim-to-code map 14/14 verified",
+    "evidence_pointer": "traceability_map.json",
+    "check": "all_verified=True, n=15",
+    "result": "True",
+    "impact": "none",
+    "resolution_test": "no action"
+  }
+]

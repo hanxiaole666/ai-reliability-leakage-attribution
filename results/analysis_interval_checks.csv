@@ -1,0 +1,5 @@
+﻿context,lower,upper,source
+post43_graphsage,0.010,0.307,analysis_timestep_pr.csv
+post43_xgboost,0.008,0.258,analysis_timestep_pr.csv
+calibrated_sage_ece,0.027,0.032,analysis_calibration.csv
+racsage_full_gate,0.435,0.493,analysis_racsage.csv

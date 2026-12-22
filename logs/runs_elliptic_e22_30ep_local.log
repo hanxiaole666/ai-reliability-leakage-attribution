@@ -1,0 +1,14 @@
+[2026-11-29T22:19:26] LAUNCH suite=E22 mode=elliptic seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=True
+[2026-11-29T22:19:26] DATA_RESOLVED=elliptic
+[2026-11-29T22:19:39] SUITE E22: 30 cells
+[2026-11-29T22:19:39] START E22_P1_sage/seed_0 model=sage view=LOCAL protocol=P1
+[2026-11-29T22:25:27] DONE  E22_P1_sage/seed_0 PR-AUC=0.9087 secs=345.2
+[2026-11-29T22:25:27] START E22_P1_sage/seed_1 model=sage view=LOCAL protocol=P1
+[2026-11-29T22:27:39] DONE  E22_P1_sage/seed_1 PR-AUC=0.9041 secs=132.1
+[2026-11-29T22:27:39] START E22_P1_sage/seed_2 model=sage view=LOCAL protocol=P1
+[2026-11-29T22:33:11] DONE  E22_P1_sage/seed_2 PR-AUC=0.9130 secs=331.7
+[2026-11-29T22:33:11] START E22_P1_sage/seed_3 model=sage view=LOCAL protocol=P1
+[2026-11-29T22:36:55] DONE  E22_P1_sage/seed_3 PR-AUC=0.9030 secs=223.3
+[2026-11-29T22:36:55] START E22_P1_sage/seed_4 model=sage view=LOCAL protocol=P1
+[2026-11-29T22:41:22] DONE  E22_P1_sage/seed_4 PR-AUC=0.9081 secs=267.2
+[2026-11-29T22:41:22] START E22_P1_sage/seed_5 model=sage view=LOCAL protocol=P1

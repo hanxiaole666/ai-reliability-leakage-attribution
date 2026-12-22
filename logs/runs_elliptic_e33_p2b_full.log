@@ -1,0 +1,52 @@
+[2026-11-30T13:52:32] LAUNCH suite=E33 mode=elliptic seeds=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] force=False
+[2026-11-30T13:52:32] DATA_RESOLVED=elliptic
+[2026-11-30T13:52:42] SUITE E33: 20 cells
+[2026-11-30T13:52:42] START E33_P2b_full_sage/seed_0 model=sage view=FULL protocol=P2b
+[2026-11-30T13:53:18] DONE  E33_P2b_full_sage/seed_0 PR-AUC=0.8972 secs=33.9
+[2026-11-30T13:53:18] START E33_P2b_full_sage/seed_1 model=sage view=FULL protocol=P2b
+[2026-11-30T13:53:52] DONE  E33_P2b_full_sage/seed_1 PR-AUC=0.8907 secs=34.0
+[2026-11-30T13:53:52] START E33_P2b_full_sage/seed_2 model=sage view=FULL protocol=P2b
+[2026-11-30T13:54:27] DONE  E33_P2b_full_sage/seed_2 PR-AUC=0.8993 secs=35.1
+[2026-11-30T13:54:27] START E33_P2b_full_sage/seed_3 model=sage view=FULL protocol=P2b
+[2026-11-30T13:55:01] DONE  E33_P2b_full_sage/seed_3 PR-AUC=0.9025 secs=33.1
+[2026-11-30T13:55:01] START E33_P2b_full_sage/seed_4 model=sage view=FULL protocol=P2b
+[2026-11-30T13:55:35] DONE  E33_P2b_full_sage/seed_4 PR-AUC=0.8892 secs=33.4
+[2026-11-30T13:55:35] START E33_P2b_full_sage/seed_5 model=sage view=FULL protocol=P2b
+[2026-11-30T13:56:08] DONE  E33_P2b_full_sage/seed_5 PR-AUC=0.9048 secs=33.3
+[2026-11-30T13:56:08] START E33_P2b_full_sage/seed_6 model=sage view=FULL protocol=P2b
+[2026-11-30T13:56:42] DONE  E33_P2b_full_sage/seed_6 PR-AUC=0.8890 secs=33.9
+[2026-11-30T13:56:42] START E33_P2b_full_sage/seed_7 model=sage view=FULL protocol=P2b
+[2026-11-30T13:57:16] DONE  E33_P2b_full_sage/seed_7 PR-AUC=0.9036 secs=32.9
+[2026-11-30T13:57:16] START E33_P2b_full_sage/seed_8 model=sage view=FULL protocol=P2b
+[2026-11-30T13:57:47] DONE  E33_P2b_full_sage/seed_8 PR-AUC=0.9061 secs=31.4
+[2026-11-30T13:57:47] START E33_P2b_full_sage/seed_9 model=sage view=FULL protocol=P2b
+[2026-11-30T13:58:23] DONE  E33_P2b_full_sage/seed_9 PR-AUC=0.9010 secs=35.0
+[2026-11-30T13:58:23] START E33_P2b_full_xgb/seed_0 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:27] DONE  E33_P2b_full_xgb/seed_0 PR-AUC=0.9783 secs=4.6
+[2026-11-30T13:58:27] START E33_P2b_full_xgb/seed_1 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:32] DONE  E33_P2b_full_xgb/seed_1 PR-AUC=0.9837 secs=4.6
+[2026-11-30T13:58:32] START E33_P2b_full_xgb/seed_2 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:37] DONE  E33_P2b_full_xgb/seed_2 PR-AUC=0.9820 secs=4.2
+[2026-11-30T13:58:37] START E33_P2b_full_xgb/seed_3 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:41] DONE  E33_P2b_full_xgb/seed_3 PR-AUC=0.9820 secs=4.3
+[2026-11-30T13:58:41] START E33_P2b_full_xgb/seed_4 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:46] DONE  E33_P2b_full_xgb/seed_4 PR-AUC=0.9802 secs=4.3
+[2026-11-30T13:58:46] START E33_P2b_full_xgb/seed_5 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:50] DONE  E33_P2b_full_xgb/seed_5 PR-AUC=0.9832 secs=4.3
+[2026-11-30T13:58:50] START E33_P2b_full_xgb/seed_6 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:58:55] DONE  E33_P2b_full_xgb/seed_6 PR-AUC=0.9812 secs=4.5
+[2026-11-30T13:58:55] START E33_P2b_full_xgb/seed_7 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:59:00] DONE  E33_P2b_full_xgb/seed_7 PR-AUC=0.9801 secs=4.3
+[2026-11-30T13:59:00] START E33_P2b_full_xgb/seed_8 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:59:04] DONE  E33_P2b_full_xgb/seed_8 PR-AUC=0.9825 secs=4.4
+[2026-11-30T13:59:04] START E33_P2b_full_xgb/seed_9 model=xgb view=FULL protocol=P2b
+[2026-11-30T13:59:09] DONE  E33_P2b_full_xgb/seed_9 PR-AUC=0.9834 secs=4.3
+[2026-11-30T13:59:10] SUMMARY=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\summary.csv
+[2026-11-30T14:02:24] LEAKAGE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_leakage.csv
+[2026-11-30T14:02:25] CALIBRATION_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_calibration.csv
+[2026-11-30T14:02:30] FEATURE_PROVENANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_feature_provenance.csv
+[2026-11-30T14:02:33] SIGNIFICANCE_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_significance.csv
+[2026-11-30T14:02:34] REPRODUCIBILITY_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_reproducibility.csv
+[2026-11-30T14:02:34] COUNTERFACTUAL_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_counterfactual.csv
+[2026-11-30T14:02:34] RESOURCES_REPORT=D:\Financial Micro-Modelling Project\GraphSAGE-Out-of-hours-verification\ccfa_pipeline\runs_elliptic\analysis_resources.csv
+[2026-11-30T14:02:34] FINISHED
